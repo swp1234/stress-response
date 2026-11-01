@@ -105,14 +105,32 @@ class StressResponseApp {
         }
 
         document.getElementById('share-page')?.addEventListener('click', () => this.sharePage());
-        document.getElementById('next-action')?.addEventListener('click', () => this.trackStage('stress_response_next_click'));
+        document.getElementById('next-action')?.addEventListener('click', () => {
+            this.trackStage('stress_response_next_click');
+            if (typeof gtag === 'function') {
+                gtag('event', 'content_cta_click', {
+                    cta_surface: 'stress_response_next',
+                    destination: document.getElementById('next-action').getAttribute('href'),
+                    source: 'stress_response_result',
+                    lang: window.i18n?.getCurrentLanguage() || 'ko'
+                });
+            }
+        });
         document.querySelector('.related-grid')?.addEventListener('click', (event) => {
             const card = event.target.closest('.related-card');
             if (card) {
                 this.trackStage('stress_response_related_click');
+                const lang = window.i18n?.getCurrentLanguage() || 'ko';
+                if (typeof gtag === 'function') {
+                    gtag('event', 'content_cta_click', {
+                        cta_surface: 'stress_response_related',
+                        destination: card.getAttribute('href'),
+                        source: 'stress_response_result',
+                        lang: lang
+                    });
+                }
                 if (!event.defaultPrevented && card.getAttribute('href')) {
                     event.preventDefault();
-                    const lang = window.i18n?.getCurrentLanguage() || 'ko';
                     const targetUrl = new URL(card.getAttribute('href'), window.location.origin);
                     targetUrl.searchParams.set('lang', lang);
                     targetUrl.searchParams.set('source', 'stress_response_related');
@@ -126,6 +144,14 @@ class StressResponseApp {
         const lang = window.i18n?.getCurrentLanguage() || 'ko';
         const next = document.getElementById('next-action');
         if (next) next.href = '/stress-check/?lang=' + encodeURIComponent(lang) + '&source=stress_response_result';
+        document.querySelectorAll('.related-grid a').forEach(a => {
+            try {
+                const u = new URL(a.getAttribute('href'), window.location.origin);
+                u.searchParams.set('lang', lang);
+                u.searchParams.set('source', 'stress_response_related');
+                a.href = u.pathname + u.search;
+            } catch(e) {}
+        });
     }
 
     hideLoader() {
@@ -271,6 +297,7 @@ class StressResponseApp {
         if (tagline) tagline.textContent = '"' + t(type.taglineKey) + '"';
 
         this.spawnConfetti();
+        this.updateDestinations();
         this.trackStage('stress_response_complete');
     }
 
