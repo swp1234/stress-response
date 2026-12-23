@@ -459,3 +459,5 @@ body {
         transition-duration: 0.01ms !important;
     }
 }
+
+[data-dopabrain-theme="d"] .carousel-name { color: #242039 !important; }

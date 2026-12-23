@@ -165,9 +165,10 @@ class StressResponseApp {
     }
 
     initTheme() {
-        const saved = localStorage.getItem('theme');
-        if (saved === 'light') {
-            document.documentElement.setAttribute('data-theme', 'light');
+        if (localStorage.getItem('theme') === 'dark') {
+            document.documentElement.removeAttribute('data-theme');
+            document.documentElement.removeAttribute('data-dopabrain-theme');
+        } else {
             const toggle = document.getElementById('theme-toggle');
             if (toggle) toggle.textContent = '\u{2600}';
         }
@@ -178,10 +179,12 @@ class StressResponseApp {
         const toggle = document.getElementById('theme-toggle');
         if (current === 'light') {
             document.documentElement.removeAttribute('data-theme');
+            document.documentElement.removeAttribute('data-dopabrain-theme');
             if (toggle) toggle.textContent = '\u{1F319}';
             localStorage.setItem('theme', 'dark');
         } else {
             document.documentElement.setAttribute('data-theme', 'light');
+            document.documentElement.setAttribute('data-dopabrain-theme', 'd');
             if (toggle) toggle.textContent = '\u{2600}';
             localStorage.setItem('theme', 'light');
         }
