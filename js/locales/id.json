@@ -112,5 +112,10 @@
   },
   "game": {
     "back": "Beranda DopaBrain"
+  },
+  "help": {
+    "title": "Arti empat label di sini",
+    "p1": "Melawan berarti membalas, menghindar berarti menjauh, membeku berarti terdiam, dan mengalah berarti menjaga suasana dengan menyetujui. Setiap adegan dari delapan menawarkan keempatnya, lalu label yang paling sering Anda pilih ditampilkan.",
+    "p2": "Kebanyakan orang memakai keempatnya, tergantung siapa yang terlibat dan apa taruhannya. Ingat satu kejadian terbaru yang mirip label teratas Anda dan tanyakan apakah itu membantu. Jika tidak, pilih satu langkah kecil untuk lain kali, misalnya meminta sepuluh menit sebelum menjawab."
   }
 }

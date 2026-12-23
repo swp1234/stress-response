@@ -112,5 +112,10 @@
   },
   "game": {
     "back": "Accueil DopaBrain"
+  },
+  "help": {
+    "title": "Ce que signifient ici les quatre réactions",
+    "p1": "Combattre, c’est tenir tête ; fuir, c’est s’éloigner ; se figer, c’est rester bloqué ; s’adapter, c’est préserver la paix en acquiesçant. Chacune des huit scènes propose les quatre, et la réaction la plus choisie s’affiche à la fin.",
+    "p2": "La plupart des gens utilisent les quatre, selon la personne et l’enjeu. Repensez à un moment récent qui ressemble à votre réaction principale et demandez-vous si elle a aidé. Sinon, choisissez un petit geste pour la prochaine fois, comme demander dix minutes avant de répondre."
   }
 }

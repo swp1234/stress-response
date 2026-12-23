@@ -112,5 +112,10 @@
   },
   "game": {
     "back": "DopaBrain Ana Sayfa"
+  },
+  "help": {
+    "title": "Dört etiket burada ne anlama geliyor",
+    "p1": "Savaşmak karşı çıkmak, kaçmak uzaklaşmak, donmak takılıp kalmak, uyum sağlamak ise onaylayarak ortamı yatıştırmaktır. Sekiz sahnenin her birinde dördü de vardır ve sonunda en çok seçtiğiniz görünür.",
+    "p2": "Çoğu insan, karşısındaki kişiye ve duruma göre dördünü de kullanır. En çok çıkan etikete benzeyen yakın bir anı düşünün ve işe yarayıp yaramadığını sorun. Yaramadıysa bir dahaki sefere deneyeceğiniz küçük bir şey seçin; örneğin yanıtlamadan önce on dakika isteyin."
   }
 }

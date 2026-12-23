@@ -112,5 +112,10 @@
   },
   "game": {
     "back": "DopaBrain Home"
+  },
+  "help": {
+    "title": "What the four labels mean here",
+    "p1": "Fight means pushing back, flight means getting away, freeze means getting stuck, and accommodating means keeping the peace by agreeing. Each of the eight scenes offers one of each, and the label you picked most is shown.",
+    "p2": "Most people use all four, depending on who is involved and what is at stake. Think of one recent moment that matches your top label and ask whether it helped. If it did not, choose one small thing to try next time, such as asking for ten minutes before you answer."
   }
 }

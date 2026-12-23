@@ -112,5 +112,10 @@
   },
   "game": {
     "back": "Início DopaBrain"
+  },
+  "help": {
+    "title": "O que os quatro rótulos significam aqui",
+    "p1": "Lutar é reagir de frente, fugir é se afastar, congelar é travar e agradar é manter a paz concordando. Cada uma das oito cenas traz as quatro opções, e no fim aparece a que você mais escolheu.",
+    "p2": "A maioria das pessoas usa as quatro, conforme quem está envolvido e o que está em jogo. Lembre um momento recente parecido com o seu rótulo principal e pergunte se ajudou. Se não, escolha algo pequeno para a próxima vez, como pedir dez minutos antes de responder."
   }
 }

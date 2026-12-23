@@ -112,5 +112,10 @@
   },
   "game": {
     "back": "DopaBrain Startseite"
+  },
+  "help": {
+    "title": "Was die vier Begriffe hier bedeuten",
+    "p1": "Kampf heißt dagegenhalten, Flucht heißt weggehen, Erstarren heißt feststecken und Anpassen heißt, durch Zustimmung Frieden zu halten. Jede der acht Szenen bietet alle vier, am Ende siehst du, was du am häufigsten gewählt hast.",
+    "p2": "Die meisten nutzen alle vier, je nachdem, wer beteiligt ist und worum es geht. Denk an einen aktuellen Moment, der zu deinem häufigsten Begriff passt, und frag dich, ob es geholfen hat. Wenn nicht, nimm dir für das nächste Mal etwas Kleines vor, etwa vor der Antwort um zehn Minuten zu bitten."
   }
 }

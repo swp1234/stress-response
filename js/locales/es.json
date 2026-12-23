@@ -112,5 +112,10 @@
   },
   "game": {
     "back": "Inicio DopaBrain"
+  },
+  "help": {
+    "title": "Qué significan aquí las cuatro etiquetas",
+    "p1": "Luchar es plantar cara, huir es apartarse, bloquearse es quedarse sin reaccionar y complacer es mantener la paz dando la razón. Cada una de las ocho escenas ofrece las cuatro, y al final ves la que más elegiste.",
+    "p2": "Casi todo el mundo usa las cuatro según la persona y lo que hay en juego. Piensa en un momento reciente parecido a tu etiqueta principal y pregúntate si ayudó. Si no, elige algo pequeño para la próxima vez, como pedir diez minutos antes de responder."
   }
 }
