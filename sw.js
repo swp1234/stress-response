@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'stress-response-';
-const CACHE_NAME = 'stress-response-v5-senses-theme';
+const CACHE_NAME = 'stress-response-v6-senses-theme';
 const APP_PATH = '/stress-response/';
 const urlsToCache = [
   './',
