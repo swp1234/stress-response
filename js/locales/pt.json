@@ -19,12 +19,6 @@
     "time_estimate": "Cerca de 1 minuto",
     "boundary": "Esta atividade autoral serve para reflexão privada. Não diagnostica estresse, trauma ou qualquer condição de saúde."
   },
-  "carousel": {
-    "fight": "Lutador",
-    "flight": "Fugitivo",
-    "freeze": "Congelado",
-    "fawn": "Submisso"
-  },
   "button": {
     "start": "Comparar minhas escolhas",
     "retry": "Tentar novamente",
@@ -73,33 +67,25 @@
     "7c": "Não consegue escolher e adia indefinidamente",
     "7d": "Pergunta a todos o que acham que deveria fazer"
   },
-  "analyzing": {
-    "title": "Preparando seu resumo...",
-    "scanning": "Comparando suas oito escolhas..."
-  },
   "result": {
     "your_type": "Sua resposta mais escolhida",
     "boundary": "Este resumo conta apenas suas escolhas aqui. Não é diagnóstico nem avaliação validada e não prova como você reage em todas as situações.",
-    "calculation": "Método: cada resposta soma um ponto ao rótulo exibido. O mais escolhido aparece; em empate, vale o primeiro rótulo correspondente.",
+    "calculation": "Como é a conta: cada resposta soma um ponto à reação que ela representa. Se houver empate, todas as reações empatadas aparecem. Os textos foram escritos para as respostas exatas que você escolheu, e suas respostas não são salvas nem enviadas.",
     "moreTests": "Explorar mais",
     "share": "Compartilhar esta atividade"
   },
   "type": {
     "fight": {
-      "name": "Lutador",
-      "tagline": "Você escolheu enfrentar diretamente com mais frequência"
+      "name": "Enfrentar"
     },
     "flight": {
-      "name": "Fugitivo",
-      "tagline": "Você escolheu sair da situação com mais frequência"
+      "name": "Se afastar"
     },
     "freeze": {
-      "name": "Congelado",
-      "tagline": "Você escolheu pausar com mais frequência"
+      "name": "Travar"
     },
     "fawn": {
-      "name": "Submisso",
-      "tagline": "Você escolheu se adaptar aos outros com mais frequência"
+      "name": "Ceder"
     }
   },
   "share": {
@@ -115,7 +101,160 @@
   },
   "help": {
     "title": "O que os quatro rótulos significam aqui",
-    "p1": "Lutar é reagir de frente, fugir é se afastar, congelar é travar e agradar é manter a paz concordando. Cada uma das oito cenas traz as quatro opções, e no fim aparece a que você mais escolheu.",
+    "p1": "Enfrentar é ir de frente, se afastar é sair da situação, travar é ficar sem reação e ceder é concordar para manter a calma. Cada uma das oito cenas oferece as quatro. O resultado mostra a reação que você mais escolheu, a segunda e as respostas que mudaram com a cena.",
     "p2": "A maioria das pessoas usa as quatro, conforme quem está envolvido e o que está em jogo. Lembre um momento recente parecido com o seu rótulo principal e pergunte se ajudou. Se não, escolha algo pequeno para a próxima vez, como pedir dez minutos antes de responder."
+  },
+  "reading": {
+    "scene": {
+      "s0": "Criticam você injustamente",
+      "s1": "Você recebe um prazo impossível",
+      "s2": "Um amigo cancela em cima da hora",
+      "s3": "Uma discussão esquenta",
+      "s4": "As tarefas se acumulam",
+      "s5": "Alguém fecha você no trânsito",
+      "s6": "Seu trabalho recebe críticas duras",
+      "s7": "Uma grande decisão está à sua frente"
+    },
+    "setting": {
+      "sudden": "Sem aviso: crítica, fechada no trânsito",
+      "people": "Entre pessoas: plano cancelado, discussão",
+      "work": "No trabalho: prazo, avaliação",
+      "self": "Por conta própria: tarefas acumuladas, grande decisão"
+    },
+    "head": {
+      "evidence": "As respostas por trás deste resultado",
+      "odd": "A resposta que fugiu do padrão",
+      "settings": "Mudou o lugar, mudou a resposta?",
+      "rest": "Ler o resto das suas respostas",
+      "try": "Uma coisa para tentar hoje",
+      "even_title": "As quatro, duas vezes cada"
+    },
+    "pair": {
+      "fight_flight": "O que você mais escolheu foi enfrentar e, em segundo, se afastar. Você decide rápido se o confronto vale a pena e raramente fica no meio do caminho.",
+      "fight_freeze": "O que você mais escolheu foi enfrentar e, em segundo, travar. Quando as palavras existem, saem na hora; quando faltam, parece que tudo desliga de uma vez.",
+      "fight_fawn": "O que você mais escolheu foi enfrentar e, em segundo, ceder. Você separa o que merece discussão do que deixa passar, e tem bastante tolerância com a segunda parte.",
+      "flight_fight": "O que você mais escolheu foi se afastar e, em segundo, enfrentar. Seu primeiro passo é tomar distância, mas, quando não dá para sair ou você não quer, você se vira e fala.",
+      "flight_freeze": "O que você mais escolheu foi se afastar e, em segundo, travar. Nenhuma das duas resolve nada na hora, então o problema costuma ficar para depois.",
+      "flight_fawn": "O que você mais escolheu foi se afastar e, em segundo, ceder. Por fora você ameniza a situação; por dentro, já está procurando a saída.",
+      "freeze_fight": "O que você mais escolheu foi travar e, em segundo, enfrentar. Um longo silêncio numa cena e uma resposta afiada em outra podem parecer repentinos para quem está por perto.",
+      "freeze_flight": "O que você mais escolheu foi travar e, em segundo, se afastar. Primeiro nada anda e, assim que consegue se mexer, você prefere mudar de lugar a bater de frente.",
+      "freeze_fawn": "O que você mais escolheu foi travar e, em segundo, ceder. A conversa pode terminar do jeito do outro antes que você descubra o que pensa.",
+      "fawn_fight": "O que você mais escolheu foi ceder e, em segundo, enfrentar. Você abre mão de muita coisa, mas, onde decide que não, o limite fica claro.",
+      "fawn_flight": "O que você mais escolheu foi ceder e, em segundo, se afastar. Na frente da pessoa você diz que está tudo bem e, quando passa da conta, toma distância em silêncio.",
+      "fawn_freeze": "O que você mais escolheu foi ceder e, em segundo, travar. Onde caberia um “não”, houve concordância ou silêncio, e a outra pessoa talvez nunca saiba que aquilo incomodou."
+    },
+    "only": {
+      "fight": "Você enfrentou nas oito cenas. Com amigo ou com chefe, no grande e no pequeno, foi de frente.",
+      "flight": "Você se afastou nas oito cenas. Pessoas, trabalho, decisões: a distância veio sempre primeiro.",
+      "freeze": "Você travou nas oito cenas. Quando era preciso falar e quando era preciso agir, primeiro tudo parou.",
+      "fawn": "Você cedeu nas oito cenas. Mesmo onde achava que tinha razão, cuidou primeiro do outro lado."
+    },
+    "spread": {
+      "fight": "O que você mais escolheu foi enfrentar, e o resto ficou espalhado. Onde não enfrentou, você fez de um jeito diferente a cada vez.",
+      "flight": "O que você mais escolheu foi se afastar, e o resto ficou espalhado. Nas cenas em que ficou, você não tinha um plano B fixo.",
+      "freeze": "O que você mais escolheu foi travar, e o resto ficou espalhado. Onde não travou, você agiu de um jeito diferente em cada cena.",
+      "fawn": "O que você mais escolheu foi ceder, e o resto ficou espalhado. Onde não cedeu, sua resposta mudou com a cena."
+    },
+    "tie": {
+      "fight_flight": "Enfrentar e se afastar empataram. Ora você encarou, ora foi embora; veja abaixo o que pesou em cada cena.",
+      "fight_freeze": "Enfrentar e travar empataram. A distância entre os dois é grande: em algumas cenas as palavras saem na hora, em outras não sai nenhuma.",
+      "fight_fawn": "Enfrentar e ceder empataram. São opostos, então aqui importa mais quem estava na sua frente do que o nome da reação.",
+      "flight_freeze": "Se afastar e travar empataram. Você saiu do lugar ou não conseguiu se mexer, e nos dois casos o confronto ficou para depois.",
+      "flight_fawn": "Se afastar e ceder empataram. Para a briga nem começar, você às vezes saiu de perto e às vezes abriu mão.",
+      "freeze_fawn": "Travar e ceder empataram. Nos dois casos a sua opinião fica guardada, e a outra pessoa pode achar que está tudo certo."
+    },
+    "even": "Você escolheu cada uma das quatro reações exatamente duas vezes. Nenhum nome dá conta sozinho, e esse é o resultado: você mudou de método conforme a cena.",
+    "strength": {
+      "clear": "Nenhuma outra reação apareceu mais de duas vezes, então a tendência é clara.",
+      "close": "Mas a vantagem é de uma resposta só. Uma única escolha diferente e o título poderia ter mudado."
+    },
+    "odd": {
+      "once": "Você respondeu assim só uma vez nas oito cenas.",
+      "few": "Esse tipo de resposta apareceu menos do que o que você mais escolheu.",
+      "none_same": "Suas oito respostas apontam para o mesmo lado, e nenhuma foge. Se há pouco tempo você agiu diferente, pense no que mudou naquele dia.",
+      "none_level": "Suas reações principais apareceram o mesmo número de vezes, então nenhuma resposta se destaca sozinha."
+    },
+    "summary": {
+      "differ": "A mesma pessoa, outro lugar, outra reação. Compare abaixo as situações em que suas duas respostas combinaram.",
+      "same": "Onde suas duas respostas combinaram, foi sempre a mesma reação. Ela não apareceu em um só tipo de lugar.",
+      "one": "Só em uma situação suas duas respostas combinaram. Ali sua reação parece definida; nas outras, dependeu dos detalhes.",
+      "none": "Nas quatro situações, suas duas respostas foram diferentes. Os detalhes da cena pesaram mais do que o lugar."
+    },
+    "same": {
+      "sudden_fight": "Você rebateu a crítica e também reagiu ao motorista. Quando algo vem sem aviso, a reação chega antes do pensamento.",
+      "sudden_flight": "Você tomou distância de quem criticou e também do motorista. Quando algo vem sem aviso, prefere se afastar a discutir.",
+      "sudden_freeze": "Você travou diante da crítica e ao volante. Quando algo vem sem aviso, precisa de um tempo antes de responder.",
+      "sudden_fawn": "Você concordou com quem criticou e deixou o motorista passar. Quanto mais repentino, mais você quis encerrar em paz.",
+      "people_fight": "Você falou com o amigo que cancelou e não recuou na discussão. O que magoa entre pessoas, você não deixa enterrado.",
+      "people_flight": "Depois do cancelamento você arrumou outro plano e, na discussão, saiu de perto. Você esfria à distância em vez de conversar sobre o que doeu.",
+      "people_freeze": "Você parou diante do cancelamento e também na discussão. Quando alguém decepciona você, as palavras chegam por último.",
+      "people_fawn": "Você tranquilizou o amigo e pediu desculpas na discussão. Não deixar nada se quebrar veio antes da sua própria decepção.",
+      "work_fight": "Você contestou o prazo e também a avaliação. No trabalho, não aceita o que não convenceu você.",
+      "work_flight": "Depois do prazo você procurou outro emprego e, depois das críticas, outros projetos. Quando o trabalho aperta, primeiro confere onde fica a saída.",
+      "work_freeze": "Suas mãos pararam diante do prazo e diante das críticas. Sob pressão no trabalho, começar é a parte mais difícil.",
+      "work_fawn": "Você aceitou o prazo sorrindo e reescreveu tudo depois das críticas. No trabalho, carrega o peso sem dizer quanto ele pesa.",
+      "self_fight": "Você resolveu na velocidade as tarefas e a grande decisão. Naquilo que só depende de você, deixar em aberto é o que mais incomoda.",
+      "self_flight": "Você escapou das tarefas com distrações e da decisão não pensando nela. A fuga apareceu quando não havia mais ninguém por perto.",
+      "self_freeze": "Você empacou na lista de tarefas e na decisão. Quanto mais opções, mais difícil pegar a primeira.",
+      "self_fawn": "Você perguntou primeiro aos outros, sobre as tarefas e sobre a decisão. Até os seus próprios assuntos começam pelo que os outros querem."
+    },
+    "mixed": {
+      "sudden": "A crítica e o motorista receberam respostas diferentes. Ser alvo de palavras e levar uma fechada não foram a mesma coisa para você.",
+      "people": "O cancelamento e a discussão receberam respostas diferentes. Você não trata uma decepção do mesmo jeito que uma briga.",
+      "work": "O prazo e as críticas receberam respostas diferentes. Trabalho demais e um julgamento do seu trabalho mexeram com você de formas distintas.",
+      "self": "As tarefas e a decisão receberam respostas diferentes. Ter coisa demais para fazer e não saber o que escolher foram dois pesos separados."
+    },
+    "try": {
+      "sudden_fight": "Da próxima vez que o sangue subir, faça uma pergunta antes de responder: “Que parte passou essa impressão?”",
+      "sudden_flight": "Se for sair, deixe uma frase: “Agora não consigo responder direito. Vamos conversar à noite.”",
+      "sudden_freeze": "Tenha uma frase pronta para quando as palavras não vierem: “Vou pensar e já te respondo.”",
+      "sudden_fawn": "Antes de ceder, respire devagar três vezes e pergunte a si se está mesmo tudo bem.",
+      "people_fight": "Quando quiser cobrar alguém, comece pelo que você sentiu, e não pelo que a pessoa fez: “Eu estava esperando por isso e fiquei triste.”",
+      "people_flight": "Escolha uma conversa da qual você escapou e marque um horário: “Vamos terminar a conversa de ontem amanhã no almoço?”",
+      "people_freeze": "Escreva em uma linha o que você não conseguiu dizer. Amanhã você decide se envia.",
+      "people_fawn": "Acrescente uma frase ao próximo “tudo bem”: “Tudo bem, mas fiquei um pouco triste.”",
+      "work_fight": "Junte uma alternativa à próxima objeção: “Sexta não dá, mas consigo entregar a primeira parte.”",
+      "work_flight": "Antes de procurar a saída, anote uma coisa que você mudaria onde está e para quem contaria.",
+      "work_freeze": "Corte o trabalho empacado em pedaços de cinco minutos e faça só o primeiro. Abrir o arquivo e digitar um título já conta.",
+      "work_fawn": "Não diga sim na hora ao próximo pedido. Tente: “Vou olhar minha agenda e respondo em uma hora.”",
+      "self_fight": "Hoje, marque primeiro o seu descanso. Se houver uma decisão, deixe o sim final para amanhã de manhã.",
+      "self_flight": "Ponha dez minutos no timer para algo que você adiou e se permita parar quando tocar.",
+      "self_freeze": "Fique com duas opções e risque uma hoje. Não é preciso seguir com a que sobrar.",
+      "self_fawn": "Escreva a sua própria resposta em uma linha antes de perguntar a alguém. Depois, pergunte a uma pessoa só."
+    },
+    "read": {
+      "s0_fight": "Você corrige na hora uma acusação injusta. Nessa velocidade, talvez só descubra depois o que a outra pessoa tinha entendido errado.",
+      "s0_flight": "Você decidiu não ficar ali aguentando. Isso protege você, mas o seu lado da história fica sem ser contado.",
+      "s0_freeze": "Era injusto e mesmo assim as palavras não vieram. A resposta que você queria costuma aparecer quando o momento já passou.",
+      "s0_fawn": "Você sabia que não era verdade e escolheu um final tranquilo. A outra pessoa pode sair achando que tinha razão.",
+      "s1_fight": "Ao que não dá, você diz que não dá. Soa como uma recusa a carregar um cronograma impossível sem ajuda.",
+      "s1_flight": "Você foi olhar outras portas sem contar ao chefe. Para você a queixa é clara, e talvez ele não faça ideia.",
+      "s1_freeze": "Você não via por onde começar, então nada começou. Parece menos preguiça e mais um trabalho que surgiu como um bloco só.",
+      "s1_fawn": "Você aceitou sorrindo, já sabendo que era demais. O “não estou dando conta” talvez só saia pouco antes do prazo.",
+      "s2_fight": "Você fala quando alguém trata um combinado como pouca coisa. Isso também mostra que tinha guardado aquele tempo para a pessoa.",
+      "s2_flight": "Você preencheu o vazio antes que a decepção se instalasse. O dia foi salvo, mas seu amigo pode não saber que você se importou.",
+      "s2_freeze": "Quando o plano sumiu, nada mais veio à cabeça. Você tinha apostado boa parte do dia naquele encontro.",
+      "s2_fawn": "Você aliviou a culpa do amigo antes de olhar para a sua decepção. Vale se perguntar de novo se estava mesmo tudo bem.",
+      "s3_fight": "Naquele momento, recuar parecia perder. Quanto mais alto o tom, mais embaçado fica o que você queria dizer no começo.",
+      "s3_flight": "Você cortou antes que crescesse. Se voltar e terminar a conversa, foi uma pausa; se não, ela fica em aberto.",
+      "s3_freeze": "Você se protegeu se fechando. Para a outra pessoa, isso pode parecer um muro, e não um tempo para pensar.",
+      "s3_fawn": "Acabar com a briga importou mais do que ter razão. Se o mesmo assunto voltar, aquele pedido de desculpas pode começar a parecer injusto.",
+      "s4_fight": "Você empurra a pilha na força. A lista encolhe, e o primeiro item riscado é o descanso.",
+      "s4_flight": "Você desviou o olhar de uma lista que era demais. Deu para respirar, mas ela continua lá e pode pesar mais da próxima vez.",
+      "s4_freeze": "Tudo parecia urgente, então nada foi escolhido. Talvez a falta de uma ordem pesasse mais do que a quantidade.",
+      "s4_fawn": "Você já estava com a agenda cheia e mesmo assim pôs a necessidade dos outros na frente. Sua lista pode estar igual no fim do dia.",
+      "s5_fight": "O susto saiu na hora em forma de barulho. Você sentiu que o outro motorista precisava saber que foi perigoso.",
+      "s5_flight": "Em vez de ganhar ou discutir, você escolheu um caminho sem aquele carro. Um pequeno desvio compensa a tranquilidade.",
+      "s5_freeze": "O carro já tinha ido embora e suas mãos continuavam apertadas. Aqui o susto chegou antes da raiva.",
+      "s5_fawn": "Você não viu motivo para disputar com um desconhecido. É quase pensar: “Deve estar com pressa por algum motivo.”",
+      "s6_fight": "Você explica que suas escolhas tinham razões. Se havia uma frase útil no meio das críticas, é fácil perdê-la nessa hora.",
+      "s6_flight": "Você tirou o coração do trabalho criticado e procurou outro lugar para ele. Talvez nunca fique claro o que precisava mudar.",
+      "s6_freeze": "Você releu as mesmas linhas e nada entrou. Talvez o tom tenha chegado antes do conteúdo.",
+      "s6_fawn": "Você mudou tudo, e não só a parte criticada. Podem ter ido embora também frases de que você gostava.",
+      "s7_fight": "Você prefere decidir e assumir a ficar pesando. Uma informação que surge depois pode ser difícil de escutar.",
+      "s7_flight": "Enquanto você não pensa nisso, parece que ainda não há nada a decidir. Se houver uma data, o tempo vai escolher por você.",
+      "s7_freeze": "O que você perderia ao escolher pareceu grande. Talvez mais informação, sozinha, não resolvesse.",
+      "s7_fawn": "Você junta opiniões em vez de decidir por conta própria. Quanto mais opiniões, mais difícil pode ser achar a sua própria vontade."
+    }
   }
 }

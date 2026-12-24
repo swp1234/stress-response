@@ -19,12 +19,6 @@
     "time_estimate": "Aproximadamente 1 minuto",
     "boundary": "Esta actividad original es para reflexión privada. No diagnostica estrés, trauma ni ninguna condición de salud."
   },
-  "carousel": {
-    "fight": "Luchador",
-    "flight": "Escapista",
-    "freeze": "Paralizado",
-    "fawn": "Complaciente"
-  },
   "button": {
     "start": "Comparar mis elecciones",
     "retry": "Intentar de nuevo",
@@ -73,33 +67,25 @@
     "7c": "No puedes elegir y lo pospones indefinidamente",
     "7d": "Preguntas a todos qué creen que deberías hacer"
   },
-  "analyzing": {
-    "title": "Preparando tu resumen...",
-    "scanning": "Comparando tus ocho elecciones..."
-  },
   "result": {
     "your_type": "Tu respuesta más elegida",
     "boundary": "Este resumen solo cuenta tus elecciones aquí. No es un diagnóstico ni una evaluación validada, y no prueba cómo respondes en todas las situaciones.",
-    "calculation": "Método: cada respuesta suma un punto a la etiqueta mostrada. Se presenta la más elegida; en caso de empate se usa la primera coincidencia.",
+    "calculation": "Cómo se cuenta: cada respuesta suma un punto a la reacción que representa. Si hay empate, se muestran todas las reacciones empatadas. Los textos están escritos para las respuestas concretas que elegiste, y tus respuestas no se guardan ni se envían.",
     "moreTests": "Explorar más",
     "share": "Compartir esta actividad"
   },
   "type": {
     "fight": {
-      "name": "Luchador",
-      "tagline": "Elegiste afrontar directamente con más frecuencia"
+      "name": "Plantar cara"
     },
     "flight": {
-      "name": "Escapista",
-      "tagline": "Elegiste alejarte con más frecuencia"
+      "name": "Alejarse"
     },
     "freeze": {
-      "name": "Paralizado",
-      "tagline": "Elegiste pausar con más frecuencia"
+      "name": "Quedarse en blanco"
     },
     "fawn": {
-      "name": "Complaciente",
-      "tagline": "Elegiste adaptarte a otros con más frecuencia"
+      "name": "Ceder"
     }
   },
   "share": {
@@ -115,7 +101,160 @@
   },
   "help": {
     "title": "Qué significan aquí las cuatro etiquetas",
-    "p1": "Luchar es plantar cara, huir es apartarse, bloquearse es quedarse sin reaccionar y complacer es mantener la paz dando la razón. Cada una de las ocho escenas ofrece las cuatro, y al final ves la que más elegiste.",
+    "p1": "Plantar cara es ir de frente, alejarse es salir de la situación, quedarse en blanco es bloquearse y ceder es dar la razón para que haya calma. Cada una de las ocho escenas ofrece las cuatro. El resultado muestra la reacción que más elegiste, la segunda y las respuestas que cambiaron con la escena.",
     "p2": "Casi todo el mundo usa las cuatro según la persona y lo que hay en juego. Piensa en un momento reciente parecido a tu etiqueta principal y pregúntate si ayudó. Si no, elige algo pequeño para la próxima vez, como pedir diez minutos antes de responder."
+  },
+  "reading": {
+    "scene": {
+      "s0": "Te critican injustamente",
+      "s1": "Te dan un plazo imposible",
+      "s2": "Un amigo cancela a última hora",
+      "s3": "Una discusión sube de tono",
+      "s4": "Se te acumulan las tareas",
+      "s5": "Alguien se te cruza en el tráfico",
+      "s6": "Critican duramente tu trabajo",
+      "s7": "Tienes delante una gran decisión"
+    },
+    "setting": {
+      "sudden": "Sin aviso: críticas, un coche que se cruza",
+      "people": "Entre personas: plan cancelado, discusión",
+      "work": "En el trabajo: plazo, valoración",
+      "self": "A solas: tareas acumuladas, gran decisión"
+    },
+    "head": {
+      "evidence": "Las respuestas detrás de este resultado",
+      "odd": "La respuesta que rompió la tónica",
+      "settings": "¿Cambió tu respuesta al cambiar el lugar?",
+      "rest": "Leer el resto de tus respuestas",
+      "try": "Una cosa para probar hoy",
+      "even_title": "Las cuatro, dos veces cada una"
+    },
+    "pair": {
+      "fight_flight": "Lo que más elegiste fue plantar cara y, después, alejarte. Decides rápido si el choque vale la pena y pocas veces te quedas a medio camino.",
+      "fight_freeze": "Lo que más elegiste fue plantar cara y, después, quedarte en blanco. Cuando tienes las palabras salen al momento; cuando faltan, parece que todo se apaga de golpe.",
+      "fight_fawn": "Lo que más elegiste fue plantar cara y, después, ceder. Separas lo que merece una discusión de lo que dejas pasar, y con lo segundo tienes bastante manga ancha.",
+      "flight_fight": "Lo que más elegiste fue alejarte y, después, plantar cara. Tu primer paso es tomar distancia, pero cuando no puedes o no quieres irte, te das la vuelta y lo dices.",
+      "flight_freeze": "Lo que más elegiste fue alejarte y, después, quedarte en blanco. Ninguna de las dos resuelve nada en el momento, así que el problema suele quedar para luego.",
+      "flight_fawn": "Lo que más elegiste fue alejarte y, después, ceder. Por fuera suavizas la situación y por dentro ya estás buscando la salida.",
+      "freeze_fight": "Lo que más elegiste fue quedarte en blanco y, después, plantar cara. Un silencio largo en una escena y una respuesta tajante en otra pueden parecer repentinos a quien está a tu lado.",
+      "freeze_flight": "Lo que más elegiste fue quedarte en blanco y, después, alejarte. Primero te bloqueas y, en cuanto puedes moverte, prefieres cambiar de sitio antes que chocar.",
+      "freeze_fawn": "Lo que más elegiste fue quedarte en blanco y, después, ceder. La conversación puede acabar a gusto de la otra persona antes de que sepas qué piensas tú.",
+      "fawn_fight": "Lo que más elegiste fue ceder y, después, plantar cara. Dejas pasar muchas cosas, pero donde decides que no, el límite queda claro.",
+      "fawn_flight": "Lo que más elegiste fue ceder y, después, alejarte. A la cara dices que está bien y, cuando ya es demasiado, tomas distancia sin decir nada.",
+      "fawn_freeze": "Lo que más elegiste fue ceder y, después, quedarte en blanco. Donde cabía un «no» hubo acuerdo o silencio, y quizá la otra persona nunca sepa que te molestó."
+    },
+    "only": {
+      "fight": "Plantaste cara en las ocho escenas. Con un amigo o con tu jefe, en lo grande y en lo pequeño, fuiste de frente.",
+      "flight": "Te alejaste en las ocho escenas. Personas, trabajo, decisiones: siempre pusiste distancia primero.",
+      "freeze": "Te quedaste en blanco en las ocho escenas. Hicieran falta palabras o actos, primero se detuvo todo.",
+      "fawn": "Cediste en las ocho escenas. Incluso donde creías tener razón, cuidaste primero de la otra parte."
+    },
+    "spread": {
+      "fight": "Lo que más elegiste fue plantar cara, y el resto quedó repartido. Donde no plantaste cara, lo resolviste de una forma distinta cada vez.",
+      "flight": "Lo que más elegiste fue alejarte, y el resto quedó repartido. En las escenas en las que no te fuiste, no tenías un plan B fijo.",
+      "freeze": "Lo que más elegiste fue quedarte en blanco, y el resto quedó repartido. Donde no te bloqueaste, actuaste de una forma distinta en cada escena.",
+      "fawn": "Lo que más elegiste fue ceder, y el resto quedó repartido. Donde no cediste, tu respuesta cambió con la escena."
+    },
+    "tie": {
+      "fight_flight": "Plantar cara y alejarte quedaron empatados. Unas veces fuiste de frente y otras te marchaste; mira abajo qué inclinó cada escena.",
+      "fight_freeze": "Plantar cara y quedarte en blanco quedaron empatados. Hay mucho recorrido entre ambos: en unas escenas las palabras salen al instante y en otras no sale ninguna.",
+      "fight_fawn": "Plantar cara y ceder quedaron empatados. Son opuestos, así que aquí importa más a quién tenías delante que el nombre de la reacción.",
+      "flight_freeze": "Alejarte y quedarte en blanco quedaron empatados. Te fuiste o no pudiste moverte, y en ambos casos el choque quedó aplazado.",
+      "flight_fawn": "Alejarte y ceder quedaron empatados. Para que no empezara una pelea, unas veces dejaste el lugar y otras diste la razón.",
+      "freeze_fawn": "Quedarte en blanco y ceder quedaron empatados. En ambos casos tu opinión se queda dentro, y la otra persona puede creer que no pasa nada."
+    },
+    "even": "Elegiste cada una de las cuatro reacciones exactamente dos veces. Ningún nombre basta por sí solo, y ese es el resultado: cambiaste de método según la escena.",
+    "strength": {
+      "clear": "Ninguna otra reacción salió más de dos veces, así que la tendencia es clara.",
+      "close": "Eso sí, gana por una sola respuesta. Con una elección distinta, el titular podría haber cambiado."
+    },
+    "odd": {
+      "once": "Respondiste así una sola vez en las ocho escenas.",
+      "few": "Este tipo de respuesta salió menos que la que más elegiste.",
+      "none_same": "Tus ocho respuestas van en la misma dirección y ninguna se sale. Si hace poco actuaste de otra manera, piensa qué fue distinto ese día.",
+      "none_level": "Tus reacciones principales salieron el mismo número de veces, así que ninguna respuesta destaca por separado."
+    },
+    "summary": {
+      "differ": "La misma persona, otro lugar, otra reacción. Compara abajo los ámbitos en los que tus dos respuestas coincidieron.",
+      "same": "Donde tus dos respuestas coincidieron, siempre fue la misma reacción. No apareció solo en un tipo de lugar.",
+      "one": "Solo en un ámbito coincidieron tus dos respuestas. Ahí tu reacción parece asentada; en los demás dependió de los detalles.",
+      "none": "En los cuatro ámbitos tus dos respuestas fueron distintas. Pesaron más los detalles de la escena que el lugar."
+    },
+    "same": {
+      "sudden_fight": "Respondiste a la crítica y también al conductor. Cuando algo llega sin avisar, tu reacción va por delante de lo que piensas.",
+      "sudden_flight": "Pusiste distancia con quien te criticaba y también con el conductor. Cuando algo llega sin avisar, prefieres alejarte a discutir.",
+      "sudden_freeze": "Te bloqueaste ante la crítica y al volante. Cuando algo llega sin avisar, necesitas tiempo antes de responder.",
+      "sudden_fawn": "Diste la razón a quien te criticaba y dejaste pasar al conductor. Cuanto más repentino era, más querías que acabara en calma.",
+      "people_fight": "Se lo dijiste al amigo que canceló y tampoco cediste en la discusión. Lo que te duele de los demás no te lo guardas.",
+      "people_flight": "Tras la cancelación hiciste otros planes y de la discusión te marchaste. Te enfrías a distancia en vez de hablar de lo que dolió.",
+      "people_freeze": "Te quedaste en blanco ante la cancelación y en la discusión. Cuando alguien te decepciona, las palabras llegan las últimas.",
+      "people_fawn": "Tranquilizaste a tu amigo y pediste perdón en la discusión. Que nada se rompiera pesó más que tu propia decepción.",
+      "work_fight": "Protestaste por el plazo y también por la valoración. En el trabajo no aceptas lo que no te convence.",
+      "work_flight": "Tras el plazo buscaste otro empleo y tras las críticas, otros proyectos. Cuando el trabajo se pone difícil, primero miras dónde está la salida.",
+      "work_freeze": "Tus manos se detuvieron ante el plazo y ante las críticas. Con presión en el trabajo, lo más difícil es empezar.",
+      "work_fawn": "Aceptaste el plazo con una sonrisa y lo reescribiste todo tras las críticas. En el trabajo cargas con el peso sin decir cuánto es.",
+      "self_fight": "Resolviste a base de velocidad las tareas y la gran decisión. En lo que depende solo de ti, lo que te cuesta es dejarlo abierto.",
+      "self_flight": "Esquivaste las tareas con distracciones y la decisión no pensando en ella. Lo de evitar apareció cuando no había nadie más delante.",
+      "self_freeze": "Te atascaste con la lista de tareas y con la decisión. Cuantas más opciones hay, más cuesta coger la primera.",
+      "self_fawn": "Preguntaste primero a los demás, por tus tareas y por tu decisión. Hasta tus propios asuntos empiezan por lo que quieren otros."
+    },
+    "mixed": {
+      "sudden": "La crítica y el conductor recibieron respuestas distintas. Que te ataquen con palabras y que se te crucen en la carretera no fue lo mismo para ti.",
+      "people": "La cancelación y la discusión recibieron respuestas distintas. No tratas igual una decepción que una pelea.",
+      "work": "El plazo y las críticas recibieron respuestas distintas. Tener demasiado trabajo y que juzguen tu trabajo te provocaron cosas diferentes.",
+      "self": "Las tareas y la decisión recibieron respuestas distintas. Tener demasiado que hacer y no saber qué elegir fueron dos cargas separadas."
+    },
+    "try": {
+      "sudden_fight": "La próxima vez que te enciendas, haz una pregunta antes de contestar: «¿Qué parte te dio esa impresión?».",
+      "sudden_flight": "Si te vas, deja una frase: «Ahora no puedo responder bien. Lo hablamos esta noche».",
+      "sudden_freeze": "Ten lista una frase para cuando no salgan las palabras: «Déjame pensarlo y te digo».",
+      "sudden_fawn": "Antes de ceder, respira despacio tres veces y pregúntate si de verdad te parece bien.",
+      "people_fight": "Cuando quieras reprochar algo, empieza por cómo te sentiste y no por lo que hizo: «Me hacía ilusión y me dio pena».",
+      "people_flight": "Elige una conversación que esquivaste y ponle hora: «¿Terminamos mañana al mediodía lo de ayer?».",
+      "people_freeze": "Escribe en una línea lo que no pudiste decir. Mañana decides si lo envías.",
+      "people_fawn": "Añade una frase a tu próximo «no pasa nada»: «No pasa nada, pero me dio un poco de pena».",
+      "work_fight": "Acompaña tu próxima objeción con una alternativa: «El viernes no llego, pero puedo tener la primera parte».",
+      "work_flight": "Antes de buscar la salida, anota una cosa que cambiarías donde estás y a quién se lo dirías.",
+      "work_freeze": "Corta el trabajo atascado en trozos de cinco minutos y haz solo el primero. Abrir el archivo y escribir un título ya cuenta.",
+      "work_fawn": "No digas que sí al momento a la próxima petición. Prueba con: «Miro mi agenda y te digo en una hora».",
+      "self_fight": "Hoy apunta primero tu descanso. Si hay algo que decidir, deja el sí definitivo para mañana por la mañana.",
+      "self_flight": "Pon diez minutos en el temporizador para algo que has aplazado y permítete parar cuando suene.",
+      "self_freeze": "Quédate con dos opciones y tacha una hoy. No tienes que llevar a cabo la que quede.",
+      "self_fawn": "Escribe tu propia respuesta en una línea antes de preguntar a nadie. Después, pregunta a una sola persona."
+    },
+    "read": {
+      "s0_fight": "Corriges al momento una acusación injusta. A esa velocidad, quizá descubras más tarde qué había entendido mal la otra persona.",
+      "s0_flight": "Decidiste no quedarte ahí aguantando. Te protege, pero tu versión se queda sin contar.",
+      "s0_freeze": "Era injusto y aun así no salieron las palabras. Lo que querías decir suele aparecer cuando el momento ya pasó.",
+      "s0_fawn": "Sabías que no era cierto y elegiste un final tranquilo. La otra persona puede irse creyendo que tenía razón.",
+      "s1_fight": "A lo que no se puede, le dices que no. Se lee como una negativa a cargar a solas con un calendario imposible.",
+      "s1_flight": "Miraste otras puertas sin decírselo a tu jefe. Tú tienes clara la queja, y puede que tu jefe no sepa nada.",
+      "s1_freeze": "No veías por dónde empezar, así que nada empezó. Parece menos pereza y más un trabajo que se veía como un solo bloque.",
+      "s1_fawn": "Aceptaste con una sonrisa sabiendo que era demasiado. Quizá no digas que no llegas hasta poco antes del plazo.",
+      "s2_fight": "Lo dices cuando alguien se toma a la ligera lo que habíais quedado. También indica que le habías reservado ese tiempo.",
+      "s2_flight": "Llenaste el hueco antes de que entrara la decepción. Salvaste el día, pero quizá tu amigo no sepa que te importó.",
+      "s2_freeze": "Al desaparecer el plan, no se te ocurrió nada más. Habías puesto buena parte del día en esa cita.",
+      "s2_fawn": "Aliviaste la culpa de tu amigo antes de mirar tu propia decepción. Vale la pena volver a preguntarte si de verdad no pasaba nada.",
+      "s3_fight": "En ese momento, echarse atrás parecía perder. Cuanto más sube el tono, más se desdibuja lo que querías decir al principio.",
+      "s3_flight": "Lo cortaste antes de que creciera. Si vuelves y termináis de hablar, fue una pausa; si no, queda pendiente.",
+      "s3_freeze": "Te protegiste cerrándote. Desde fuera puede parecer un muro y no un rato para pensar.",
+      "s3_fawn": "Acabar la pelea importó más que tener razón. Si vuelve el mismo tema, esa disculpa puede empezar a parecerte injusta.",
+      "s4_fight": "Empujas la montaña de tareas a pura fuerza. La lista se acorta y lo primero que se tacha es el descanso.",
+      "s4_flight": "Apartaste la vista de una lista que era demasiado. Tomaste aire, pero sigue ahí y puede pesar más la próxima vez.",
+      "s4_freeze": "Todo parecía urgente, así que no elegiste nada. Quizá no tener un orden costaba más que la cantidad.",
+      "s4_fawn": "Ya tenías de sobra y aun así pusiste primero lo que necesitaban los demás. Tu lista puede seguir igual al final del día.",
+      "s5_fight": "El susto salió enseguida en forma de ruido. Sentiste que el otro conductor tenía que saber que fue peligroso.",
+      "s5_flight": "En vez de ganar o discutir, elegiste un camino sin ese coche. Un pequeño rodeo compensa si te da calma.",
+      "s5_freeze": "El coche ya se había ido y tus manos seguían apretadas. Aquí el susto llegó antes que el enfado.",
+      "s5_fawn": "No viste motivo para competir con alguien que no conoces. Es casi pensar: «Tendrá prisa por algo».",
+      "s6_fight": "Explicas que tus decisiones tenían un motivo. Si había una frase útil entre las críticas, en ese momento es fácil perdérsela.",
+      "s6_flight": "Retiraste las ganas del trabajo criticado y buscaste otro lugar donde ponerlas. Puede que no llegues a saber qué había que arreglar.",
+      "s6_freeze": "Leíste otra vez las mismas líneas y no entró nada. Quizá el tono te llegó antes que el contenido.",
+      "s6_fawn": "Lo cambiaste todo, no solo la parte criticada. Quizá se fueron también frases que te gustaban.",
+      "s7_fight": "Prefieres decidir y responder por ello antes que seguir dándole vueltas. Lo que se sepa después puede costarte escucharlo.",
+      "s7_flight": "Mientras no lo piensas, parece que aún no hay nada que decidir. Si hay una fecha, el tiempo elegirá por ti.",
+      "s7_freeze": "Lo que perderías al elegir se veía grande. Quizá no se arreglaba solo con más información.",
+      "s7_fawn": "Reúnes opiniones en vez de decidir a solas. Cuantas más juntas, más puede costarte encontrar lo que quieres tú."
+    }
   }
 }

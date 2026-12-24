@@ -19,12 +19,6 @@
     "time_estimate": "About 1 minute",
     "boundary": "This author-created activity is for private reflection. It does not diagnose stress, trauma, or any health condition."
   },
-  "carousel": {
-    "fight": "Fighter",
-    "flight": "Flighter",
-    "freeze": "Freezer",
-    "fawn": "Fawner"
-  },
   "button": {
     "start": "Compare My Choices",
     "retry": "Try Again",
@@ -73,33 +67,25 @@
     "7c": "Can't choose and delay indefinitely",
     "7d": "Ask everyone else what they think you should do"
   },
-  "analyzing": {
-    "title": "Preparing your summary...",
-    "scanning": "Comparing your eight choices..."
-  },
   "result": {
     "your_type": "Your most-selected response",
     "boundary": "This summary only counts the choices you made here. It is not a diagnosis, a validated assessment, or proof of how you respond in every situation.",
-    "calculation": "How it works: each answer adds one point to its displayed response label. The most-selected label is shown; ties use the first matching label.",
+    "calculation": "How it works: each answer adds one point to the response it stands for. If responses are level, all of them are shown. The notes are written for the exact answers you picked, and your answers are not saved or sent.",
     "moreTests": "Explore More",
     "share": "Share this activity"
   },
   "type": {
     "fight": {
-      "name": "Fighter",
-      "tagline": "You chose direct confrontation most often"
+      "name": "Pushing back"
     },
     "flight": {
-      "name": "Flighter",
-      "tagline": "You chose leaving the situation most often"
+      "name": "Getting away"
     },
     "freeze": {
-      "name": "Freezer",
-      "tagline": "You chose pausing most often"
+      "name": "Freezing up"
     },
     "fawn": {
-      "name": "Fawner",
-      "tagline": "You chose accommodating others most often"
+      "name": "Keeping the peace"
     }
   },
   "share": {
@@ -115,7 +101,160 @@
   },
   "help": {
     "title": "What the four labels mean here",
-    "p1": "Fight means pushing back, flight means getting away, freeze means getting stuck, and accommodating means keeping the peace by agreeing. Each of the eight scenes offers one of each, and the label you picked most is shown.",
+    "p1": "Pushing back means meeting it head on, getting away means leaving, freezing up means getting stuck, and keeping the peace means agreeing to calm things down. Each of the eight scenes offers one of each. The result shows the response you picked most, the one that came second, and where a different scene changed your answer.",
     "p2": "Most people use all four, depending on who is involved and what is at stake. Think of one recent moment that matches your top label and ask whether it helped. If it did not, choose one small thing to try next time, such as asking for ten minutes before you answer."
+  },
+  "reading": {
+    "scene": {
+      "s0": "Criticized unfairly",
+      "s1": "Given an impossible deadline",
+      "s2": "A friend cancels at the last minute",
+      "s3": "An argument heats up",
+      "s4": "Tasks pile up",
+      "s5": "Someone cuts you off in traffic",
+      "s6": "Harsh feedback on your work",
+      "s7": "Facing a major decision"
+    },
+    "setting": {
+      "sudden": "Out of nowhere: criticism, being cut off",
+      "people": "Between people: cancelled plans, an argument",
+      "work": "At work: a deadline, feedback",
+      "self": "On your own: piled-up tasks, a big decision"
+    },
+    "head": {
+      "evidence": "The answers behind this result",
+      "odd": "The answer that broke the pattern",
+      "settings": "Did a new setting change your answer?",
+      "rest": "Read the rest of your answers",
+      "try": "One thing to try today",
+      "even_title": "All four, twice each"
+    },
+    "pair": {
+      "fight_flight": "You pushed back most, and getting away came second. You decide quickly whether something is worth the clash, and rarely hang around in between.",
+      "fight_freeze": "You pushed back most, and freezing up came second. When you have the words they come out at once, and when you don't, everything seems to switch off together.",
+      "fight_fawn": "You pushed back most, and keeping the peace came second. You seem to sort things into worth arguing and worth letting go, and you are generous with the second pile.",
+      "flight_fight": "You got away most, and pushing back came second. Distance is your first move, but when you can't leave or don't want to, you turn round and say it.",
+      "flight_freeze": "You got away most, and freezing up came second. Neither settles anything on the spot, so the problem tends to be left for later.",
+      "flight_fawn": "You got away most, and keeping the peace came second. You smooth things over on the surface while already looking for the door.",
+      "freeze_fight": "You froze most, and pushing back came second. A long silence in one scene and a sharp reply in another can look sudden to the person next to you.",
+      "freeze_flight": "You froze most, and getting away came second. First you lock up, and once you can move, you would rather change places than clash.",
+      "freeze_fawn": "You froze most, and keeping the peace came second. Conversations can end on the other person's terms before you have worked out what you think.",
+      "fawn_fight": "You kept the peace most, and pushing back came second. You give way on a lot, but where you choose not to, the line is clear.",
+      "fawn_flight": "You kept the peace most, and getting away came second. You say it's fine to their face, then quietly step back when it gets too much.",
+      "fawn_freeze": "You kept the peace most, and freezing up came second. Where a \"no\" could go, there is agreement or silence, so people may never learn that you minded."
+    },
+    "only": {
+      "fight": "You pushed back in all eight scenes. Friend or boss, big or small, you met it head on.",
+      "flight": "You got away in all eight scenes. People, work, decisions: each time you put distance in first.",
+      "freeze": "You froze in all eight scenes. Whether the moment called for words or for action, everything stopped first.",
+      "fawn": "You kept the peace in all eight scenes. Even where you knew you were right, you looked after the other side first."
+    },
+    "spread": {
+      "fight": "You pushed back most, and the rest did not gather around any one response. Where you didn't push back, you handled it a different way each time.",
+      "flight": "You got away most, and the rest did not gather around any one response. In the scenes where you stayed, you had no fixed plan B.",
+      "freeze": "You froze most, and the rest did not gather around any one response. In the scenes where you didn't lock up, you moved differently each time.",
+      "fawn": "You kept the peace most, and the rest did not gather around any one response. Where you didn't give way, your answer changed with the scene."
+    },
+    "tie": {
+      "fight_flight": "Pushing back and getting away came out level. You either took it on or left, so look below for what tipped each scene one way.",
+      "fight_freeze": "Pushing back and freezing up came out level. That is a wide swing: words straight away in some scenes, none at all in others.",
+      "fight_fawn": "Pushing back and keeping the peace came out level. These are opposites, so who was in front of you matters more here than either name.",
+      "flight_freeze": "Getting away and freezing up came out level. You moved off or locked in place, and either way the clash was put off.",
+      "flight_fawn": "Getting away and keeping the peace came out level. To stop a fight from starting, you left the room some of the time and gave way the rest.",
+      "freeze_fawn": "Freezing up and keeping the peace came out level. Both keep your opinion inside, so the other person may think nothing is wrong."
+    },
+    "even": "You picked each of the four responses exactly twice. No single name fits, and that is the finding: you changed your method with the scene.",
+    "strength": {
+      "clear": "No other response came up more than twice, so the lean is clear.",
+      "close": "It leads by a single answer, though. One different pick and the headline could have changed."
+    },
+    "odd": {
+      "once": "You gave this kind of answer only once in the eight scenes.",
+      "few": "This kind of answer came up less often than the one you chose most.",
+      "none_same": "All eight answers point the same way, so nothing broke the pattern. If you acted differently one day recently, think about what was different.",
+      "none_level": "Your main responses came up equally often, so no single answer stands apart."
+    },
+    "summary": {
+      "differ": "Same person, different place, different response. Compare the settings below where both answers matched.",
+      "same": "Wherever both answers matched, it was the same response. You brought it to more than one kind of place.",
+      "one": "Only one setting got the same response twice. Your reaction looks settled there and depended on the details everywhere else.",
+      "none": "In all four settings your two answers differed. The details of each scene decided more than the setting did."
+    },
+    "same": {
+      "sudden_fight": "You hit back at the criticism and at the driver. When something lands without warning, your reaction gets there before your thinking.",
+      "sudden_flight": "You put space between yourself and the critic, and the driver too. When something lands without warning, you choose distance over argument.",
+      "sudden_freeze": "You locked up at the criticism and at the wheel. When something lands without warning, you need time before you can answer.",
+      "sudden_fawn": "You agreed with the critic and waved the driver on. The more sudden it was, the more you wanted it over quietly.",
+      "people_fight": "You spoke up to the friend who cancelled and in the argument. Hurt feelings between people don't stay buried with you.",
+      "people_flight": "You filled the cancelled evening and walked out of the argument. You cool off at a distance instead of talking the hurt through.",
+      "people_freeze": "You went still over the cancelled plans and in the argument. When a person lets you down, words come last.",
+      "people_fawn": "You reassured the friend and apologized in the argument. Keeping things from breaking came ahead of your own disappointment.",
+      "work_fight": "You objected to the deadline and to the feedback. At work you don't take what hasn't convinced you.",
+      "work_flight": "You looked for a new job after the deadline and new projects after the feedback. When work gets rough, you check the exit first.",
+      "work_freeze": "Your hands stopped at the deadline and again at the feedback. Under pressure at work, starting is the hardest part.",
+      "work_fawn": "You smiled at the deadline and rewrote everything after the feedback. At work you carry the load without mentioning its weight.",
+      "self_fight": "You used speed on the piled-up tasks and on the big decision. With problems that are yours alone, holding them open is what bothers you.",
+      "self_flight": "You dodged the task list with distractions and the decision by not thinking about it. The avoiding happened when nobody else was there.",
+      "self_freeze": "You got stuck on the task list and on the decision. The more options there are, the harder it is to pick up the first one.",
+      "self_fawn": "You asked other people first, about your tasks and about your decision. Even your own problems start with what others want."
+    },
+    "mixed": {
+      "sudden": "Criticism and the driver got different answers. Being hit with words and being cut off on the road were not the same thing to you.",
+      "people": "The cancelled plans and the argument got different answers. You don't treat being let down and being in a fight the same way.",
+      "work": "The deadline and the feedback got different answers. Too much work and a verdict on your work pulled different reactions out of you.",
+      "self": "The task list and the decision got different answers. Having too much to do and not knowing what to choose were separate loads."
+    },
+    "try": {
+      "sudden_fight": "Next time you flare up, ask one question before you answer: \"Which part looked that way to you?\"",
+      "sudden_flight": "If you leave, leave a sentence behind: \"I can't answer this well right now. Let's talk tonight.\"",
+      "sudden_freeze": "Learn one line for when words won't come: \"Let me think and get back to you.\"",
+      "sudden_fawn": "Before you give way, take three slow breaths and ask yourself whether it really is fine.",
+      "people_fight": "When you want to call someone out, start with how it felt, not what they did: \"I'd been looking forward to it, so I was let down.\"",
+      "people_flight": "Pick one conversation you slipped out of and give it a time: \"Can we finish yesterday's talk over lunch tomorrow?\"",
+      "people_freeze": "Write the thing you couldn't say as one line in your notes. Decide tomorrow whether to send it.",
+      "people_fawn": "Add one sentence to your next \"it's fine\": \"It's fine, but I was a bit disappointed.\"",
+      "work_fight": "Attach one alternative to your next objection: \"Friday won't work, but I can have the first part done.\"",
+      "work_flight": "Before you look for the exit, write down one thing you would change where you are, and who you would tell.",
+      "work_freeze": "Cut the stuck job into five-minute pieces and do only the first. Opening the file and typing a title counts.",
+      "work_fawn": "Don't say yes to the next request on the spot. Try: \"Let me check my schedule and tell you in an hour.\"",
+      "self_fight": "Put your break in the calendar first today. If there is a decision to make, leave the final yes until tomorrow morning.",
+      "self_flight": "Set a ten-minute timer on one thing you have put off, and allow yourself to stop when it rings.",
+      "self_freeze": "Cut your options down to two and cross one out today. You don't have to act on the one that's left.",
+      "self_fawn": "Write your own answer in one line before you ask anyone. Then ask just one person."
+    },
+    "read": {
+      "s0_fight": "You move to set an unfair claim straight at once. At that speed, you may only find out later what they had misunderstood.",
+      "s0_flight": "You decided not to stand there and take it. That protects you, but your side of the story never gets told.",
+      "s0_freeze": "It was unfair and still no words came. The reply you wanted probably shows up once the moment has passed.",
+      "s0_fawn": "You knew it was wrong and chose a quiet ending. The scene closes, but they may walk away thinking they were right.",
+      "s1_fight": "You say no to what can't be done. It reads as refusing to carry an impossible schedule alone.",
+      "s1_flight": "You looked for another door without telling your boss. The complaint is clear to you, and your boss may have no idea.",
+      "s1_freeze": "You couldn't see where to begin, so nothing began. That looks less like laziness and more like seeing the job as one solid block.",
+      "s1_fawn": "You took it with a smile while knowing it was too much. The word \"struggling\" may not come out until just before the deadline.",
+      "s2_fight": "You name it when someone treats your plans lightly. It also says you had kept that time free for them.",
+      "s2_flight": "You filled the gap before the disappointment could settle in. The evening was saved, but your friend may not know you minded.",
+      "s2_freeze": "When the plan vanished, no next thing came to mind. You had put a good part of the day on that one meeting.",
+      "s2_fawn": "You eased your friend's guilt before looking at your own disappointment. Whether it truly was fine is worth a second question.",
+      "s3_fight": "Backing off felt like losing in that moment. The louder it gets, the harder it is to hear the point you started with.",
+      "s3_flight": "You cut it off before it grew. If you come back and finish the talk it was a break, and if you don't, it stays open.",
+      "s3_freeze": "You protected yourself by closing up. To the other person it can look like a wall, not like time to think.",
+      "s3_fawn": "Ending the fight mattered more than being right. If the same issue returns, that apology may start to feel unfair.",
+      "s4_fight": "You push the pile down by force. The list gets shorter, and rest is the first thing crossed off.",
+      "s4_flight": "You looked away from a list that was too much. You got some air, but the list hasn't moved and may feel heavier next time.",
+      "s4_freeze": "Everything looked urgent, so nothing got picked. Not having an order may have been harder than the amount.",
+      "s4_fawn": "Your own plate was full and you still put others' needs first in line. Your list may look the same at the end of the day.",
+      "s5_fight": "The fright came out as noise straight away. You felt the other driver had to know it was dangerous.",
+      "s5_flight": "You chose a road without that car over winning or arguing. A small detour is worth the calm to you.",
+      "s5_freeze": "Your hands were still tight after the car was gone. Here the shock arrived before any anger did.",
+      "s5_fawn": "You saw no reason to compete with a stranger. You come close to assuming they had some reason to hurry.",
+      "s6_fight": "You explain that your choices had reasons. If there was one useful line in the harsh feedback, it is easy to miss just then.",
+      "s6_flight": "You took your heart out of the criticized work and looked for a new place to put it. What needed fixing may stay unknown.",
+      "s6_freeze": "You read the same lines again and nothing went in. The tone may have reached you before the content did.",
+      "s6_fawn": "You changed everything, not only the part they criticized. Lines you were happy with may have gone too.",
+      "s7_fight": "You would rather decide and answer for it than keep weighing. News that turns up after the decision may be hard to hear.",
+      "s7_flight": "As long as you don't think about it, it feels as if nothing has to be decided yet. If there is a date on it, time will choose for you.",
+      "s7_freeze": "What you would lose by choosing looked large. More information alone may not have solved it.",
+      "s7_fawn": "You gather opinions instead of deciding alone. The more you collect, the harder your own wish can be to find."
+    }
   }
 }

@@ -19,12 +19,6 @@
     "time_estimate": "Yaklaşık 1 dakika",
     "boundary": "Bu özgün etkinlik kişisel düşünme içindir. Stres, travma veya herhangi bir sağlık durumunu teşhis etmez."
   },
-  "carousel": {
-    "fight": "Savaşçı",
-    "flight": "Kaçak",
-    "freeze": "Donuk",
-    "fawn": "Uyumlu"
-  },
   "button": {
     "start": "Seçimlerimi karşılaştır",
     "retry": "Tekrar dene",
@@ -73,33 +67,25 @@
     "7c": "Seçemezsin ve süresiz ertelersin",
     "7d": "Herkese ne yapman gerektiğini düşündüklerini sorarsın"
   },
-  "analyzing": {
-    "title": "Özetiniz hazırlanıyor...",
-    "scanning": "Sekiz seçiminiz karşılaştırılıyor..."
-  },
   "result": {
-    "your_type": "En çok seçtiğiniz tepki",
-    "boundary": "Bu özet yalnızca burada yaptığınız seçimleri sayar. Tanı veya doğrulanmış değerlendirme değildir ve her durumdaki tepkinizi kanıtlamaz.",
-    "calculation": "Yöntem: her yanıt gösterilen tepki etiketine bir puan ekler. En çok seçilen gösterilir; eşitlikte ilk eşleşen etiket kullanılır.",
+    "your_type": "En çok seçtiğin tepki",
+    "boundary": "Bu özet yalnızca burada yaptığın seçimleri sayar. Tanı veya doğrulanmış değerlendirme değildir ve her durumdaki tepkini kanıtlamaz.",
+    "calculation": "Nasıl hesaplanıyor: Her yanıt, temsil ettiği tepkiye bir puan ekler. Eşitlik olursa eşit çıkan tepkilerin hepsi gösterilir. Metinler, seçtiğin yanıtların her biri için ayrı yazıldı. Yanıtların kaydedilmez ve hiçbir yere gönderilmez.",
     "moreTests": "Daha fazlası",
     "share": "Bu etkinliği paylaş"
   },
   "type": {
     "fight": {
-      "name": "Savaşçı",
-      "tagline": "En sık doğrudan yüzleşmeyi seçtiniz"
+      "name": "Karşı çıkmak"
     },
     "flight": {
-      "name": "Kaçak",
-      "tagline": "En sık durumdan uzaklaşmayı seçtiniz"
+      "name": "Uzaklaşmak"
     },
     "freeze": {
-      "name": "Donuk",
-      "tagline": "En sık durmayı seçtiniz"
+      "name": "Donup kalmak"
     },
     "fawn": {
-      "name": "Uyumlu",
-      "tagline": "En sık başkalarına uyum sağlamayı seçtiniz"
+      "name": "Alttan almak"
     }
   },
   "share": {
@@ -115,7 +101,160 @@
   },
   "help": {
     "title": "Dört etiket burada ne anlama geliyor",
-    "p1": "Savaşmak karşı çıkmak, kaçmak uzaklaşmak, donmak takılıp kalmak, uyum sağlamak ise onaylayarak ortamı yatıştırmaktır. Sekiz sahnenin her birinde dördü de vardır ve sonunda en çok seçtiğiniz görünür.",
-    "p2": "Çoğu insan, karşısındaki kişiye ve duruma göre dördünü de kullanır. En çok çıkan etikete benzeyen yakın bir anı düşünün ve işe yarayıp yaramadığını sorun. Yaramadıysa bir dahaki sefere deneyeceğiniz küçük bir şey seçin; örneğin yanıtlamadan önce on dakika isteyin."
+    "p1": "Karşı çıkmak üstüne gitmek, uzaklaşmak oradan ayrılmak, donup kalmak kilitlenmek, alttan almak ise onaylayarak ortamı yatıştırmaktır. Sekiz sahnenin her birinde dördü de vardır. Sonuçta en çok seçtiğin tepkiyi, ikinci sıradakini ve sahneye göre değişen yanıtlarını görürsün.",
+    "p2": "Çoğu insan, karşısındaki kişiye ve duruma göre dördünü de kullanır. En çok çıkan tepkine benzeyen yakın bir anı düşün ve işe yarayıp yaramadığını sor. Yaramadıysa bir dahaki sefere deneyeceğin küçük bir şey seç. Örneğin yanıtlamadan önce on dakika iste."
+  },
+  "reading": {
+    "scene": {
+      "s0": "Haksız yere eleştirildiğinde",
+      "s1": "İmkânsız bir teslim tarihi verildiğinde",
+      "s2": "Arkadaşın planı son dakikada iptal ettiğinde",
+      "s3": "Tartışma alevlendiğinde",
+      "s4": "İşler biriktiğinde",
+      "s5": "Trafikte biri önüne kırdığında",
+      "s6": "Yaptığın iş sert biçimde eleştirildiğinde",
+      "s7": "Büyük bir karar vermen gerektiğinde"
+    },
+    "setting": {
+      "sudden": "Ansızın gelenler: eleştiri, önüne kıran araç",
+      "people": "İnsanlar arasında: iptal edilen plan, tartışma",
+      "work": "İşte: teslim tarihi, değerlendirme",
+      "self": "Kendi başına: biriken işler, büyük karar"
+    },
+    "head": {
+      "evidence": "Bu sonucu oluşturan yanıtlar",
+      "odd": "Akışı bozan yanıt",
+      "settings": "Ortam değişince yanıtın da değişti mi?",
+      "rest": "Diğer yanıtlarını oku",
+      "try": "Bugün deneyebileceğin bir şey",
+      "even_title": "Dördü de ikişer kez"
+    },
+    "pair": {
+      "fight_flight": "En çok karşı çıkmayı seçtin, ikinci sırada uzaklaşmak var. Bir çatışmaya değip değmeyeceğine çabuk karar veriyor, arada pek oyalanmıyorsun.",
+      "fight_freeze": "En çok karşı çıkmayı seçtin, ikinci sırada donup kalmak var. Söyleyecek sözün varsa hemen çıkıyor, yoksa her şey bir anda sönüyor gibi.",
+      "fight_fawn": "En çok karşı çıkmayı seçtin, ikinci sırada alttan almak var. Tartışmaya değecek olanla bırakılacak olanı ayırıyor, bıraktıklarına karşı epey hoşgörülü davranıyorsun.",
+      "flight_fight": "En çok uzaklaşmayı seçtin, ikinci sırada karşı çıkmak var. İlk adımın araya mesafe koymak, ama gidemediğin ya da gitmek istemediğin yerde dönüp sözünü söylüyorsun.",
+      "flight_freeze": "En çok uzaklaşmayı seçtin, ikinci sırada donup kalmak var. İkisi de o anda bir şeyi çözmediği için sorun kolayca sonraya kalıyor.",
+      "flight_fawn": "En çok uzaklaşmayı seçtin, ikinci sırada alttan almak var. Dışarıdan ortamı yumuşatırken içinden çıkış yolunu arıyorsun.",
+      "freeze_fight": "En çok donup kalmayı seçtin, ikinci sırada karşı çıkmak var. Bir sahnede uzun bir sessizlik, ötekinde sert bir yanıt, yanındakilere ani gelebilir.",
+      "freeze_flight": "En çok donup kalmayı seçtin, ikinci sırada uzaklaşmak var. Önce kilitleniyor, kıpırdayabildiğin anda da çatışmak yerine yer değiştirmeyi seçiyorsun.",
+      "freeze_fawn": "En çok donup kalmayı seçtin, ikinci sırada alttan almak var. Sen ne düşündüğünü toparlamadan konuşma karşındakinin istediği gibi bitebilir.",
+      "fawn_fight": "En çok alttan almayı seçtin, ikinci sırada karşı çıkmak var. Pek çok şeyi bırakıyorsun, ama bırakmamaya karar verdiğin yerde sınırın net.",
+      "fawn_flight": "En çok alttan almayı seçtin, ikinci sırada uzaklaşmak var. Yüz yüzeyken sorun yok diyor, ağır gelmeye başlayınca sessizce mesafe koyuyorsun.",
+      "fawn_freeze": "En çok alttan almayı seçtin, ikinci sırada donup kalmak var. \"Hayır\" denebilecek yerde onay ya da sessizlik olduğu için karşındaki rahatsız olduğunu hiç öğrenmeyebilir."
+    },
+    "only": {
+      "fight": "Sekiz sahnenin hepsinde karşı çıktın. Karşında arkadaşın da olsa patronun da olsa, konu büyük de olsa küçük de olsa üstüne gittin.",
+      "flight": "Sekiz sahnenin hepsinde uzaklaştın. İnsanlar, iş, kararlar: her seferinde önce araya mesafe koydun.",
+      "freeze": "Sekiz sahnenin hepsinde donup kaldın. Konuşmak gerekirken de harekete geçmek gerekirken de önce her şey durdu.",
+      "fawn": "Sekiz sahnenin hepsinde alttan aldın. Haklı olduğunu düşündüğün yerde bile önce karşı tarafı gözettin."
+    },
+    "spread": {
+      "fight": "En çok karşı çıkmayı seçtin, geri kalanı tek bir tepkide toplanmadı. Karşı çıkmadığın sahnelerde her seferinde başka bir yol izledin.",
+      "flight": "En çok uzaklaşmayı seçtin, geri kalanı tek bir tepkide toplanmadı. Gitmediğin sahnelerde belirli bir yedek planın yoktu.",
+      "freeze": "En çok donup kalmayı seçtin, geri kalanı tek bir tepkide toplanmadı. Kilitlenmediğin sahnelerde her defasında farklı davrandın.",
+      "fawn": "En çok alttan almayı seçtin, geri kalanı tek bir tepkide toplanmadı. Alttan almadığın yerlerde yanıtın sahneye göre değişti."
+    },
+    "tie": {
+      "fight_flight": "Karşı çıkmak ve uzaklaşmak eşit çıktı. Bazen üstüne gittin, bazen ayrıldın. Her sahnede neyin ağır bastığına aşağıdan bak.",
+      "fight_freeze": "Karşı çıkmak ve donup kalmak eşit çıktı. Aradaki fark büyük: Bazı sahnelerde sözler hemen geliyor, bazılarında hiç gelmiyor.",
+      "fight_fawn": "Karşı çıkmak ve alttan almak eşit çıktı. Bunlar birbirinin tersi, bu yüzden karşında kimin olduğu tepkinin adından daha önemli.",
+      "flight_freeze": "Uzaklaşmak ve donup kalmak eşit çıktı. Ya yer değiştirdin ya olduğun yerde kaldın, iki durumda da çatışma ertelendi.",
+      "flight_fawn": "Uzaklaşmak ve alttan almak eşit çıktı. Kavga çıkmasın diye bazen oradan ayrıldın, bazen de geri adım attın.",
+      "freeze_fawn": "Donup kalmak ve alttan almak eşit çıktı. İkisinde de fikrin içeride kalıyor, karşındaki her şeyin yolunda olduğunu sanabilir."
+    },
+    "even": "Dört tepkinin her birini tam ikişer kez seçtin. Tek bir ad yetmiyor, sonuç da tam olarak bu: Yöntemini sahneye göre değiştirdin.",
+    "strength": {
+      "clear": "Diğer tepkiler ikiden fazla çıkmadı, yani eğilim belirgin.",
+      "close": "Yine de fark yalnızca bir yanıt. Tek bir seçimin farklı olsaydı başlık da değişebilirdi."
+    },
+    "odd": {
+      "once": "Sekiz sahnede bu tür bir yanıtı yalnızca bir kez verdin.",
+      "few": "Bu tür yanıt, en çok seçtiğinden daha az çıktı.",
+      "none_same": "Sekiz yanıtın da aynı yöne bakıyor, aykırı düşen yok. Yakınlarda farklı davrandığın bir gün olduysa o gün neyin değişik olduğunu düşün.",
+      "none_level": "Öne çıkan tepkilerin eşit sayıda çıktı, bu yüzden tek başına ayrılan bir yanıt yok."
+    },
+    "summary": {
+      "differ": "Aynı kişi, başka ortam, başka tepki. Aşağıda iki yanıtının örtüştüğü ortamları karşılaştır.",
+      "same": "İki yanıtının örtüştüğü her ortamda aynı tepki çıktı. Yani tek bir ortama özgü değildi.",
+      "one": "Yalnızca bir ortamda aynı tepkiyi iki kez verdin. Orada tepkin oturmuş görünüyor, diğerlerinde ayrıntılara bağlıydı.",
+      "none": "Dört ortamın hepsinde iki yanıtın farklıydı. Ortamdan çok sahnenin ayrıntıları belirleyici oldu."
+    },
+    "same": {
+      "sudden_fight": "Eleştiriye de sürücüye de hemen karşılık verdin. Bir şey habersiz geldiğinde tepkin düşüncenden önce varıyor.",
+      "sudden_flight": "Eleştiren kişiyle de sürücüyle de arana mesafe koydun. Bir şey habersiz geldiğinde tartışmak yerine uzaklaşıyorsun.",
+      "sudden_freeze": "Eleştiri karşısında da direksiyonda da donup kaldın. Bir şey habersiz geldiğinde yanıt vermeden önce zamana ihtiyacın oluyor.",
+      "sudden_fawn": "Eleştirene hak verdin, sürücüye de yol verdin. Olay ne kadar aniyse sessizce kapanmasını o kadar istedin.",
+      "people_fight": "Planı iptal eden arkadaşına da tartışmada da sözünü söyledin. İnsanlar arasındaki kırgınlığı içine gömmüyorsun.",
+      "people_flight": "İptalden sonra başka plan yaptın, tartışmada ise oradan ayrıldın. Kırgınlığı konuşmak yerine uzakta soğutuyorsun.",
+      "people_freeze": "Plan iptal olunca da tartışmada da kalakaldın. Biri seni hayal kırıklığına uğrattığında en son sözler geliyor.",
+      "people_fawn": "Arkadaşını rahatlattın, tartışmada da özür diledin. Aranızın bozulmaması kendi kırgınlığından önce geldi.",
+      "work_fight": "Teslim tarihine de değerlendirmeye de itiraz ettin. İşte seni ikna etmeyen şeyi olduğu gibi kabul etmiyorsun.",
+      "work_flight": "Teslim tarihinden sonra yeni iş, eleştiriden sonra yeni proje aradın. İş zorlaşınca önce çıkış kapısına bakıyorsun.",
+      "work_freeze": "Teslim tarihi karşısında da eleştiri karşısında da elin durdu. İşte baskı olunca en zoru başlamak oluyor.",
+      "work_fawn": "Teslim tarihini gülümseyerek kabul ettin, eleştiriden sonra her şeyi yeniden yazdın. İşte yükü ağırlığını söylemeden taşıyorsun.",
+      "self_fight": "Biriken işleri de büyük kararı da hızla geçtin. Yalnızca seni ilgilendiren konularda asıl zor gelen, işi açıkta bırakmak.",
+      "self_flight": "Biriken işlerden oyalanarak, karardan ise düşünmeyerek kaçtın. Kaçınma, yanında başka kimse yokken ortaya çıktı.",
+      "self_freeze": "Görev listesinde de kararda da takılıp kaldın. Seçenek arttıkça ilkini eline almak zorlaşıyor.",
+      "self_fawn": "İşlerin için de kararın için de önce başkalarına sordun. Kendi konuların bile başkalarının isteğiyle başlıyor."
+    },
+    "mixed": {
+      "sudden": "Eleştiri ve sürücü farklı yanıtlar aldı. Sözle hedef alınmak ile yolda önüne kırılması senin için aynı şey değildi.",
+      "people": "İptal ve tartışma farklı yanıtlar aldı. Hayal kırıklığına ve kavgaya aynı biçimde yaklaşmıyorsun.",
+      "work": "Teslim tarihi ve eleştiri farklı yanıtlar aldı. İşin çokluğu ile işinin yargılanması sende başka tepkiler uyandırdı.",
+      "self": "Biriken işler ve karar farklı yanıtlar aldı. Yapacak çok şey olması ile neyi seçeceğini bilememek iki ayrı yüktü."
+    },
+    "try": {
+      "sudden_fight": "Bir dahaki sefere parladığında yanıt vermeden önce tek bir soru sor: \"Hangi kısmı sana öyle geldi?\"",
+      "sudden_flight": "Ayrılsan bile bir cümle bırak: \"Şu an iyi yanıt veremem. Akşam konuşalım.\"",
+      "sudden_freeze": "Söz bulamadığın anlar için bir cümleyi hazır tut: \"Biraz düşüneyim, sana döneceğim.\"",
+      "sudden_fawn": "Alttan almadan önce üç kez yavaşça nefes al ve bunun gerçekten sorun olup olmadığını kendine sor.",
+      "people_fight": "Birine sitem etmek istediğinde onun hatasıyla değil, kendi duygunla başla: \"Dört gözle bekliyordum, o yüzden üzüldüm.\"",
+      "people_flight": "Kaçtığın bir konuşmayı seç ve ona bir saat ver: \"Dünkü konuyu yarın öğlen tamamlayalım mı?\"",
+      "people_freeze": "Söyleyemediğin şeyi notlarına tek satır olarak yaz. Gönderip göndermeyeceğine yarın karar ver.",
+      "people_fawn": "Bir sonraki \"sorun değil\"ine bir cümle ekle: \"Sorun değil, ama biraz üzüldüm.\"",
+      "work_fight": "Bir sonraki itirazına bir seçenek ekle: \"Cumaya yetişmez, ama ilk bölümü bitirebilirim.\"",
+      "work_flight": "Çıkış aramadan önce bulunduğun yerde değiştirmek istediğin bir şeyi ve bunu kime söyleyeceğini yaz.",
+      "work_freeze": "Takılan işi beş dakikalık parçalara böl ve yalnızca ilkini yap. Dosyayı açıp başlık yazmak da sayılır.",
+      "work_fawn": "Bir sonraki isteğe hemen evet deme. Şunu dene: \"Takvimime bakayım, bir saat içinde söylerim.\"",
+      "self_fight": "Bugün önce molanı takvime yaz. Verilecek bir karar varsa son sözü yarın sabaha bırak.",
+      "self_flight": "Ertelediğin bir iş için on dakikalık süre tut ve çaldığında bırakmana izin ver.",
+      "self_freeze": "Seçenekleri ikiye indir ve bugün birinin üstünü çiz. Kalanı uygulamak zorunda değilsin.",
+      "self_fawn": "Kimseye sormadan önce kendi yanıtını tek satırda yaz. Ardından yalnızca bir kişiye sor."
+    },
+    "read": {
+      "s0_fight": "Haksız bir suçlamayı hemen düzeltiyorsun. Bu hızla, karşındakinin neyi yanlış anladığını ancak sonradan öğrenebilirsin.",
+      "s0_flight": "Orada durup bunu dinlememeye karar verdin. Bu seni koruyor, ama senin tarafın anlatılmadan kalıyor.",
+      "s0_freeze": "Haksızdı, yine de söz çıkmadı. Söylemek istediğin yanıt çoğu zaman o an geçtikten sonra akla gelir.",
+      "s0_fawn": "Doğru olmadığını bildiğin hâlde sakin bir son seçtin. Karşındaki haklı olduğunu sanarak ayrılabilir.",
+      "s1_fight": "Olmayacak şeye olmaz diyorsun. Bu, imkânsız bir takvimi tek başına yüklenmeyi reddetmek gibi okunuyor.",
+      "s1_flight": "Patronuna söylemeden başka kapılara baktın. Şikâyetin senin için açık, ama patronunun haberi olmayabilir.",
+      "s1_freeze": "Nereden başlayacağını göremediğin için hiçbir şey başlamadı. Bu tembellikten çok, işin tek parça bir kütle gibi görünmesine benziyor.",
+      "s1_fawn": "Fazla olduğunu bile bile gülümseyerek kabul ettin. \"Zorlanıyorum\" sözü ancak teslimden hemen önce çıkabilir.",
+      "s2_fight": "Biri verdiği sözü hafife aldığında bunu dile getiriyorsun. Bu, o zamanı onun için ayırdığını da gösteriyor.",
+      "s2_flight": "Hayal kırıklığı yerleşmeden boşluğu doldurdun. Gün kurtuldu, ama arkadaşın buna üzüldüğünü bilmeyebilir.",
+      "s2_freeze": "Plan ortadan kalkınca aklına başka bir şey gelmedi. Demek ki gününün büyük bölümünü o buluşmaya bağlamıştın.",
+      "s2_fawn": "Kendi kırgınlığına bakmadan önce arkadaşının mahcubiyetini hafiflettin. Gerçekten sorun olmadığını kendine bir kez daha sormaya değer.",
+      "s3_fight": "O anda geri çekilmek kaybetmek gibi geldi. Ses yükseldikçe en başta söylemek istediğin şey bulanıklaşıyor.",
+      "s3_flight": "Büyümeden kestin. Dönüp konuşmayı tamamlarsan bu bir mola olur, yoksa konu açık kalır.",
+      "s3_freeze": "İçine kapanarak kendini korudun. Karşındaki bunu düşünme süresi olarak değil, bir duvar olarak görebilir.",
+      "s3_fawn": "Kavganın bitmesi haklı çıkmaktan önemliydi. Aynı konu yeniden açılırsa o özür sana haksızlık gibi gelmeye başlayabilir.",
+      "s4_fight": "Birikeni güç kullanarak itiyorsun. Liste kısalıyor, üstü ilk çizilen de dinlenmek oluyor.",
+      "s4_flight": "Fazla gelen bir listeden gözünü kaçırdın. Biraz soluklandın, ama liste yerinde duruyor ve bir dahaki bakışta daha ağır gelebilir.",
+      "s4_freeze": "Hepsi acil göründüğü için hiçbirini seçemedin. Belki de bir sıranın olmaması, işin çokluğundan daha zordu.",
+      "s4_fawn": "Kendi işin başından aşkınken bile başkalarının ihtiyacını öne aldın. Listen gün sonunda aynı kalabilir.",
+      "s5_fight": "Korku hemen sese dönüştü. Öteki sürücünün bunun tehlikeli olduğunu bilmesi gerektiğini hissettin.",
+      "s5_flight": "Kazanmak ya da tartışmak yerine o arabanın olmadığı bir yol seçtin. Biraz dolanmak, gelen huzura değiyor.",
+      "s5_freeze": "Araba gittikten sonra bile ellerin hâlâ sıkıydı. Burada şaşkınlık öfkeden önce geldi.",
+      "s5_fawn": "Tanımadığın biriyle yarışmak için bir neden görmedin. \"Herhâlde acelesi var\" demeye yakın bir yanıt.",
+      "s6_fight": "Seçimlerinin bir nedeni olduğunu anlatıyorsun. Sert eleştirinin içinde işe yarar bir cümle varsa o anda gözden kaçması kolaydır.",
+      "s6_flight": "Eleştirilen işten gönlünü çekip ona yeni bir yer aradın. Neyin düzeltilmesi gerektiği bilinmeden kalabilir.",
+      "s6_freeze": "Aynı satırları yeniden okudun ve hiçbiri içeri girmedi. Belki de sana içerikten önce üslup ulaştı.",
+      "s6_fawn": "Yalnızca eleştirilen yeri değil, her şeyi değiştirdin. Beğendiğin cümleler de silinmiş olabilir.",
+      "s7_fight": "Uzun uzun tartmak yerine karar verip sorumluluğunu almayı seçiyorsun. Karardan sonra gelen yeni bilgiyi duymak zor olabilir.",
+      "s7_flight": "Düşünmediğin sürece henüz karar verilecek bir şey yokmuş gibi geliyor. Ama bir tarih varsa zaman senin yerine seçer.",
+      "s7_freeze": "Seçince kaybedeceğin şey gözüne büyük göründü. Yalnızca daha fazla bilgi bunu çözmeyebilirdi.",
+      "s7_fawn": "Tek başına karar vermek yerine fikir topluyorsun. Fikirler çoğaldıkça kendi isteğini bulmak zorlaşabilir."
+    }
   }
 }

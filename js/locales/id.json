@@ -19,12 +19,6 @@
     "time_estimate": "Sekitar 1 menit",
     "boundary": "Aktivitas buatan penulis ini untuk refleksi pribadi. Ini tidak mendiagnosis stres, trauma, atau kondisi kesehatan apa pun."
   },
-  "carousel": {
-    "fight": "Petarung",
-    "flight": "Pelari",
-    "freeze": "Pembeku",
-    "fawn": "Penurut"
-  },
   "button": {
     "start": "Bandingkan pilihan saya",
     "retry": "Coba lagi",
@@ -73,33 +67,25 @@
     "7c": "Tidak bisa memilih dan menunda tanpa batas",
     "7d": "Bertanya ke semua orang apa yang harus dilakukan"
   },
-  "analyzing": {
-    "title": "Menyiapkan ringkasan...",
-    "scanning": "Membandingkan delapan pilihan Anda..."
-  },
   "result": {
-    "your_type": "Respons yang paling sering dipilih",
-    "boundary": "Ringkasan ini hanya menghitung pilihan Anda di sini. Ini bukan diagnosis atau penilaian tervalidasi dan bukan bukti respons Anda di setiap situasi.",
-    "calculation": "Cara kerja: setiap jawaban menambah satu poin pada label yang ditampilkan. Label terbanyak ditampilkan; jika seri, label pertama yang cocok digunakan.",
+    "your_type": "Respons yang paling sering kamu pilih",
+    "boundary": "Ringkasan ini hanya menghitung pilihanmu di sini. Ini bukan diagnosis atau penilaian tervalidasi dan bukan bukti responsmu di setiap situasi.",
+    "calculation": "Cara menghitung: setiap jawaban menambah satu poin pada respons yang diwakilinya. Jika seri, semua respons yang seri ditampilkan. Tulisannya dibuat untuk jawaban yang kamu pilih, dan jawabanmu tidak disimpan atau dikirim.",
     "moreTests": "Jelajahi lagi",
     "share": "Bagikan aktivitas ini"
   },
   "type": {
     "fight": {
-      "name": "Petarung",
-      "tagline": "Anda paling sering memilih menghadapi langsung"
+      "name": "Melawan"
     },
     "flight": {
-      "name": "Pelari",
-      "tagline": "Anda paling sering memilih meninggalkan situasi"
+      "name": "Menjauh"
     },
     "freeze": {
-      "name": "Pembeku",
-      "tagline": "Anda paling sering memilih berhenti sejenak"
+      "name": "Membeku"
     },
     "fawn": {
-      "name": "Penurut",
-      "tagline": "Anda paling sering memilih menyesuaikan diri dengan orang lain"
+      "name": "Mengalah"
     }
   },
   "share": {
@@ -115,7 +101,160 @@
   },
   "help": {
     "title": "Arti empat label di sini",
-    "p1": "Melawan berarti membalas, menghindar berarti menjauh, membeku berarti terdiam, dan mengalah berarti menjaga suasana dengan menyetujui. Setiap adegan dari delapan menawarkan keempatnya, lalu label yang paling sering Anda pilih ditampilkan.",
-    "p2": "Kebanyakan orang memakai keempatnya, tergantung siapa yang terlibat dan apa taruhannya. Ingat satu kejadian terbaru yang mirip label teratas Anda dan tanyakan apakah itu membantu. Jika tidak, pilih satu langkah kecil untuk lain kali, misalnya meminta sepuluh menit sebelum menjawab."
+    "p1": "Melawan berarti menghadapi langsung, menjauh berarti meninggalkan situasi, membeku berarti terpaku, dan mengalah berarti menyetujui demi suasana tenang. Setiap adegan dari delapan menawarkan keempatnya. Hasilnya menampilkan respons yang paling sering kamu pilih, urutan keduanya, dan jawaban yang berubah saat adegannya berubah.",
+    "p2": "Kebanyakan orang memakai keempatnya, tergantung siapa yang terlibat dan apa taruhannya. Ingat satu kejadian terbaru yang mirip respons teratasmu dan tanyakan apakah itu membantu. Jika tidak, pilih satu langkah kecil untuk lain kali, misalnya meminta sepuluh menit sebelum menjawab."
+  },
+  "reading": {
+    "scene": {
+      "s0": "Dikritik secara tidak adil",
+      "s1": "Diberi tenggat yang mustahil",
+      "s2": "Teman batal di menit terakhir",
+      "s3": "Perdebatan memanas",
+      "s4": "Tugas menumpuk",
+      "s5": "Jalurmu dipotong di jalan",
+      "s6": "Hasil kerjamu dikritik keras",
+      "s7": "Menghadapi keputusan besar"
+    },
+    "setting": {
+      "sudden": "Datang tiba-tiba: kritik, jalur dipotong",
+      "people": "Antarorang: janji batal, perdebatan",
+      "work": "Pekerjaan: tenggat, penilaian",
+      "self": "Urusan sendiri: tugas menumpuk, keputusan besar"
+    },
+    "head": {
+      "evidence": "Jawaban di balik hasil ini",
+      "odd": "Jawaban yang keluar dari pola",
+      "settings": "Beda tempat, beda jawaban?",
+      "rest": "Baca jawabanmu yang lain",
+      "try": "Satu hal untuk dicoba hari ini",
+      "even_title": "Keempatnya, masing-masing dua kali"
+    },
+    "pair": {
+      "fight_flight": "Kamu paling sering melawan, lalu di urutan kedua menjauh. Kamu cepat memutuskan apakah sesuatu layak diperdebatkan dan jarang berlama-lama di tengah.",
+      "fight_freeze": "Kamu paling sering melawan, lalu di urutan kedua membeku. Kalau kata-katanya ada, langsung keluar. Kalau tidak ada, semuanya seperti padam sekaligus.",
+      "fight_fawn": "Kamu paling sering melawan, lalu di urutan kedua mengalah. Kamu memilah mana yang perlu diperdebatkan dan mana yang dilepas, dan untuk yang dilepas kamu cukup longgar.",
+      "flight_fight": "Kamu paling sering menjauh, lalu di urutan kedua melawan. Langkah pertamamu mengambil jarak, tapi saat tidak bisa atau tidak mau pergi, kamu berbalik dan mengatakannya.",
+      "flight_freeze": "Kamu paling sering menjauh, lalu di urutan kedua membeku. Keduanya tidak menyelesaikan apa pun saat itu juga, jadi masalahnya mudah tertunda.",
+      "flight_fawn": "Kamu paling sering menjauh, lalu di urutan kedua mengalah. Di luar kamu melunakkan suasana, sementara di dalam kamu sudah mencari jalan keluar.",
+      "freeze_fight": "Kamu paling sering membeku, lalu di urutan kedua melawan. Diam panjang di satu adegan dan balasan tajam di adegan lain bisa terasa mendadak bagi orang di dekatmu.",
+      "freeze_flight": "Kamu paling sering membeku, lalu di urutan kedua menjauh. Awalnya kamu terpaku, dan begitu bisa bergerak, kamu lebih suka pindah tempat daripada berbenturan.",
+      "freeze_fawn": "Kamu paling sering membeku, lalu di urutan kedua mengalah. Pembicaraan bisa selesai sesuai keinginan orang lain sebelum kamu tahu apa pendapatmu sendiri.",
+      "fawn_fight": "Kamu paling sering mengalah, lalu di urutan kedua melawan. Banyak hal kamu relakan, tapi di tempat kamu memilih tidak mengalah, batasnya jelas.",
+      "fawn_flight": "Kamu paling sering mengalah, lalu di urutan kedua menjauh. Di depan orangnya kamu bilang tidak apa-apa, lalu diam-diam mengambil jarak saat sudah terlalu berat.",
+      "fawn_freeze": "Kamu paling sering mengalah, lalu di urutan kedua membeku. Di tempat yang seharusnya ada kata \"tidak\", yang muncul persetujuan atau diam, jadi orang lain mungkin tidak pernah tahu kamu keberatan."
+    },
+    "only": {
+      "fight": "Kamu melawan di kedelapan adegan. Teman atau bos, urusan besar atau kecil, kamu hadapi langsung.",
+      "flight": "Kamu menjauh di kedelapan adegan. Orang, pekerjaan, keputusan: setiap kali kamu ambil jarak lebih dulu.",
+      "freeze": "Kamu membeku di kedelapan adegan. Saat perlu bicara maupun saat perlu bertindak, semuanya berhenti dulu.",
+      "fawn": "Kamu mengalah di kedelapan adegan. Bahkan saat merasa benar, kamu lebih dulu menjaga pihak lain."
+    },
+    "spread": {
+      "fight": "Kamu paling sering melawan, dan sisanya tidak berkumpul di satu respons. Saat tidak melawan, caramu berbeda setiap kali.",
+      "flight": "Kamu paling sering menjauh, dan sisanya tidak berkumpul di satu respons. Di adegan ketika kamu bertahan, tidak ada rencana cadangan yang tetap.",
+      "freeze": "Kamu paling sering membeku, dan sisanya tidak berkumpul di satu respons. Di adegan ketika kamu tidak terpaku, gerakmu berbeda-beda.",
+      "fawn": "Kamu paling sering mengalah, dan sisanya tidak berkumpul di satu respons. Di tempat kamu tidak mengalah, jawabanmu berubah mengikuti adegannya."
+    },
+    "tie": {
+      "fight_flight": "Melawan dan menjauh sama banyaknya. Kadang kamu hadapi, kadang kamu pergi. Lihat di bawah apa yang menentukan di tiap adegan.",
+      "fight_freeze": "Melawan dan membeku sama banyaknya. Rentangnya lebar: di sebagian adegan kata-kata langsung keluar, di sebagian lain tidak ada satu pun.",
+      "fight_fawn": "Melawan dan mengalah sama banyaknya. Keduanya berlawanan, jadi siapa yang ada di depanmu lebih penting di sini daripada nama responsnya.",
+      "flight_freeze": "Menjauh dan membeku sama banyaknya. Kamu pindah atau terpaku di tempat, dan keduanya menunda benturan.",
+      "flight_fawn": "Menjauh dan mengalah sama banyaknya. Supaya pertengkaran tidak terjadi, kadang kamu meninggalkan tempat dan kadang kamu merelakan.",
+      "freeze_fawn": "Membeku dan mengalah sama banyaknya. Keduanya menyimpan pendapatmu di dalam, jadi orang lain bisa mengira tidak ada masalah."
+    },
+    "even": "Kamu memilih keempat respons masing-masing tepat dua kali. Tidak ada satu nama yang cocok, dan itulah hasilnya: kamu mengganti cara sesuai adegan.",
+    "strength": {
+      "clear": "Tidak ada respons lain yang muncul lebih dari dua kali, jadi kecenderungannya jelas.",
+      "close": "Tapi selisihnya hanya satu jawaban. Satu pilihan saja berbeda, judulnya bisa berubah."
+    },
+    "odd": {
+      "once": "Jawaban jenis ini hanya muncul sekali dari delapan adegan.",
+      "few": "Jawaban jenis ini lebih jarang muncul daripada yang paling sering kamu pilih.",
+      "none_same": "Kedelapan jawabanmu searah, jadi tidak ada yang menyimpang. Kalau belakangan ini ada hari ketika kamu bertindak lain, ingat apa yang berbeda hari itu.",
+      "none_level": "Respons utamamu muncul sama banyaknya, jadi tidak ada satu jawaban yang menonjol sendiri."
+    },
+    "summary": {
+      "differ": "Orangnya sama, tempatnya lain, responsnya ikut lain. Bandingkan di bawah tempat-tempat yang kedua jawabannya cocok.",
+      "same": "Di mana pun kedua jawabanmu cocok, responsnya selalu sama. Respons ini tidak hanya muncul di satu jenis tempat.",
+      "one": "Hanya satu tempat yang mendapat respons sama dua kali. Di sana reaksimu tampak tetap, sedangkan di tempat lain tergantung rinciannya.",
+      "none": "Di keempat tempat, dua jawabanmu berbeda. Rincian adegannya lebih menentukan daripada tempatnya."
+    },
+    "same": {
+      "sudden_fight": "Kritik kamu balas, pengemudi itu juga kamu klakson. Saat sesuatu datang tanpa tanda, reaksimu tiba lebih dulu daripada pikiran.",
+      "sudden_flight": "Kamu mengambil jarak dari pengkritik, juga dari pengemudi itu. Saat sesuatu datang tanpa tanda, kamu memilih menjauh daripada berdebat.",
+      "sudden_freeze": "Kamu terpaku saat dikritik dan saat di balik setir. Ketika sesuatu datang tanpa tanda, kamu perlu waktu sebelum bisa menjawab.",
+      "sudden_fawn": "Kamu mengiyakan pengkritik dan memberi jalan kepada pengemudi itu. Makin mendadak kejadiannya, makin kamu ingin itu selesai dengan tenang.",
+      "people_fight": "Kamu bicara kepada teman yang batal dan tidak mundur dalam perdebatan. Rasa kecewa pada orang tidak kamu pendam.",
+      "people_flight": "Setelah janji batal kamu membuat rencana lain, dan dari perdebatan kamu pergi. Kamu mendinginkan diri dari jauh, bukan membicarakan yang mengganjal.",
+      "people_freeze": "Kamu terdiam saat janji batal dan saat berdebat. Ketika seseorang mengecewakanmu, kata-kata datang paling akhir.",
+      "people_fawn": "Kamu menenangkan teman dan minta maaf dalam perdebatan. Menjaga hubungan tetap utuh kamu dahulukan daripada kecewamu sendiri.",
+      "work_fight": "Kamu menolak tenggatnya dan membantah kritiknya. Di pekerjaan, kamu tidak menerima begitu saja hal yang belum meyakinkanmu.",
+      "work_flight": "Setelah tenggat itu kamu mencari kerja baru, dan setelah kritik mencari proyek lain. Saat pekerjaan memberat, kamu cek dulu pintu keluarnya.",
+      "work_freeze": "Tanganmu berhenti di depan tenggat dan di depan kritik. Saat tertekan di pekerjaan, memulai adalah bagian tersulit.",
+      "work_fawn": "Kamu menerima tenggat sambil tersenyum dan menulis ulang semuanya setelah dikritik. Di pekerjaan, kamu memikul beban tanpa bilang seberapa berat.",
+      "self_fight": "Tugas menumpuk dan keputusan besar sama-sama kamu terobos dengan cepat. Untuk urusanmu sendiri, membiarkannya menggantung justru lebih mengganggu.",
+      "self_flight": "Tugas kamu hindari dengan hiburan, dan keputusan dengan tidak memikirkannya. Menghindar muncul saat tidak ada orang lain di sana.",
+      "self_freeze": "Kamu macet di daftar tugas dan juga di keputusan. Makin banyak pilihan, makin sulit mengambil yang pertama.",
+      "self_fawn": "Kamu bertanya dulu kepada orang lain, soal tugasmu dan soal keputusanmu. Urusanmu sendiri pun dimulai dari keinginan orang lain."
+    },
+    "mixed": {
+      "sudden": "Kritik dan pengemudi itu mendapat jawaban berbeda. Diserang dengan kata-kata dan dipotong di jalan bukan hal yang sama bagimu.",
+      "people": "Janji batal dan perdebatan mendapat jawaban berbeda. Kamu tidak memperlakukan rasa kecewa sama seperti pertengkaran.",
+      "work": "Tenggat dan kritik mendapat jawaban berbeda. Pekerjaan yang terlalu banyak dan penilaian atas pekerjaanmu memancing reaksi yang lain.",
+      "self": "Tugas dan keputusan mendapat jawaban berbeda. Terlalu banyak yang harus dikerjakan dan tidak tahu mau memilih apa adalah dua beban terpisah."
+    },
+    "try": {
+      "sudden_fight": "Lain kali emosimu naik, ajukan satu pertanyaan sebelum menjawab: \"Bagian mana yang terlihat begitu?\"",
+      "sudden_flight": "Kalaupun pergi, tinggalkan satu kalimat: \"Aku belum bisa menjawab dengan baik sekarang. Nanti malam kita bicara lagi.\"",
+      "sudden_freeze": "Siapkan satu kalimat untuk saat kata-kata tidak keluar: \"Aku pikirkan dulu, nanti kukabari.\"",
+      "sudden_fawn": "Sebelum mengalah, tarik napas pelan tiga kali dan tanyakan pada diri sendiri apakah ini memang tidak apa-apa.",
+      "people_fight": "Saat ingin menegur seseorang, mulai dari perasaanmu, bukan kesalahannya: \"Aku sudah menunggu-nunggu, jadi agak kecewa.\"",
+      "people_flight": "Pilih satu obrolan yang kamu hindari dan tentukan waktunya: \"Obrolan kemarin kita lanjutkan besok siang, ya?\"",
+      "people_freeze": "Tulis hal yang tidak sempat kamu katakan dalam satu baris catatan. Besok baru putuskan mau dikirim atau tidak.",
+      "people_fawn": "Tambahkan satu kalimat pada \"tidak apa-apa\" berikutnya: \"Tidak apa-apa, tapi aku sedikit kecewa.\"",
+      "work_fight": "Sertakan satu alternatif pada keberatanmu berikutnya: \"Jumat tidak bisa, tapi bagian pertamanya bisa selesai.\"",
+      "work_flight": "Sebelum mencari jalan keluar, tulis satu hal yang ingin kamu ubah di tempatmu sekarang dan kepada siapa kamu akan menyampaikannya.",
+      "work_freeze": "Potong pekerjaan yang macet jadi bagian lima menit dan kerjakan yang pertama saja. Membuka berkas dan mengetik judul sudah dihitung.",
+      "work_fawn": "Jangan langsung mengiyakan permintaan berikutnya. Coba bilang: \"Aku lihat jadwal dulu, satu jam lagi kukabari.\"",
+      "self_fight": "Hari ini, tentukan dulu waktu istirahatmu. Kalau ada yang harus diputuskan, simpan keputusan akhirnya untuk besok pagi.",
+      "self_flight": "Pasang pengatur waktu sepuluh menit untuk satu hal yang tertunda, dan izinkan dirimu berhenti saat berbunyi.",
+      "self_freeze": "Sisakan dua pilihan dan coret satu hari ini. Yang tersisa tidak harus kamu jalankan.",
+      "self_fawn": "Tulis jawabanmu sendiri dalam satu baris sebelum bertanya. Setelah itu, tanyakan kepada satu orang saja."
+    },
+    "read": {
+      "s0_fight": "Tuduhan yang tidak adil langsung kamu luruskan. Karena secepat itu, kamu mungkin baru tahu belakangan apa yang disalahpahami orang itu.",
+      "s0_flight": "Kamu memutuskan tidak berdiri di sana dan menerimanya. Itu melindungimu, tapi ceritamu dari sisi ini tidak tersampaikan.",
+      "s0_freeze": "Rasanya tidak adil, tapi kata-kata tidak keluar. Balasan yang kamu inginkan biasanya muncul setelah momennya lewat.",
+      "s0_fawn": "Kamu tahu itu tidak benar dan memilih akhir yang tenang. Orang itu bisa saja pergi dengan merasa dirinya benar.",
+      "s1_fight": "Yang tidak bisa, kamu bilang tidak bisa. Ini terbaca sebagai penolakan memikul jadwal mustahil sendirian.",
+      "s1_flight": "Kamu melihat pintu lain tanpa memberi tahu bosmu. Bagimu keluhannya jelas, tapi bosmu mungkin tidak tahu sama sekali.",
+      "s1_freeze": "Kamu tidak tahu harus mulai dari mana, jadi tidak ada yang mulai. Ini lebih mirip pekerjaan yang terlihat sebagai satu bongkahan daripada kemalasan.",
+      "s1_fawn": "Kamu menerimanya sambil tersenyum padahal tahu itu berlebihan. Kata \"kewalahan\" mungkin baru keluar menjelang tenggat.",
+      "s2_fight": "Kamu menyebutnya saat orang menyepelekan janji. Itu juga berarti kamu memang sudah mengosongkan waktu untuknya.",
+      "s2_flight": "Kamu mengisi waktu kosong sebelum rasa kecewa sempat masuk. Harimu selamat, tapi temanmu mungkin tidak tahu kamu keberatan.",
+      "s2_freeze": "Begitu rencananya hilang, tidak ada hal lain yang terpikir. Sebagian besar harimu rupanya sudah kamu titipkan pada janji itu.",
+      "s2_fawn": "Kamu meringankan rasa bersalah temanmu sebelum melihat kecewamu sendiri. Apakah itu sungguh tidak apa-apa layak ditanyakan sekali lagi.",
+      "s3_fight": "Saat itu, mundur terasa seperti kalah. Makin keras suaranya, makin kabur hal yang awalnya ingin kamu sampaikan.",
+      "s3_flight": "Kamu memutusnya sebelum membesar. Kalau kamu kembali dan menuntaskan obrolan, itu jeda. Kalau tidak, urusannya tetap terbuka.",
+      "s3_freeze": "Kamu melindungi diri dengan menutup mulut. Bagi orang lain, itu bisa tampak seperti tembok, bukan waktu untuk berpikir.",
+      "s3_fawn": "Mengakhiri pertengkaran lebih penting bagimu daripada menjadi benar. Kalau soal yang sama muncul lagi, permintaan maaf itu bisa terasa tidak adil.",
+      "s4_fight": "Kamu mendorong tumpukan itu dengan tenaga. Daftarnya memendek, dan yang pertama dicoret adalah istirahat.",
+      "s4_flight": "Kamu memalingkan mata dari daftar yang terlalu berat. Kamu sempat bernapas, tapi daftarnya masih di sana dan bisa terasa lebih berat nanti.",
+      "s4_freeze": "Semuanya terlihat mendesak, jadi tidak ada yang terpilih. Tidak punya urutan mungkin lebih berat daripada jumlahnya.",
+      "s4_fawn": "Urusanmu sendiri sudah penuh, tapi kebutuhan orang lain tetap kamu taruh paling depan. Daftarmu mungkin masih sama di penghujung hari.",
+      "s5_fight": "Rasa kagetmu langsung keluar jadi suara. Kamu merasa pengemudi itu harus tahu bahwa tadi berbahaya.",
+      "s5_flight": "Daripada menang atau berdebat, kamu memilih jalan tanpa mobil itu. Memutar sedikit sepadan dengan tenangnya.",
+      "s5_freeze": "Mobilnya sudah pergi, tanganmu masih mencengkeram. Di adegan ini kaget datang lebih dulu daripada marah.",
+      "s5_fawn": "Kamu merasa tidak ada gunanya bersaing dengan orang asing. Ini dekat dengan pikiran, \"Mungkin dia sedang terburu-buru.\"",
+      "s6_fight": "Kamu menjelaskan bahwa pilihanmu ada alasannya. Kalau ada satu kalimat berguna di dalam kritik keras itu, saat itu mudah terlewat.",
+      "s6_flight": "Kamu menarik hati dari karya yang dikritik dan mencari tempat baru untuknya. Apa yang perlu diperbaiki mungkin tetap tidak kamu ketahui.",
+      "s6_freeze": "Kamu membaca baris yang sama lagi dan tidak ada yang masuk. Mungkin nadanya sampai lebih dulu daripada isinya.",
+      "s6_fawn": "Kamu mengubah semuanya, bukan hanya bagian yang dikritik. Kalimat yang kamu sukai mungkin ikut hilang.",
+      "s7_fight": "Kamu lebih suka memutuskan dan menanggungnya daripada terus menimbang. Kabar yang datang setelahnya mungkin sulit kamu dengar.",
+      "s7_flight": "Selama tidak dipikirkan, rasanya belum ada yang harus diputuskan. Kalau ada batas waktunya, waktu yang akan memilih untukmu.",
+      "s7_freeze": "Hal yang akan hilang karena memilih terlihat besar. Tambahan informasi saja mungkin tidak cukup untuk menyelesaikannya.",
+      "s7_fawn": "Kamu mengumpulkan pendapat, bukan memutuskan sendirian. Makin banyak pendapat, makin sulit menemukan keinginanmu sendiri."
+    }
   }
 }

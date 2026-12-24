@@ -106,11 +106,11 @@
     <meta name="theme-color" content="#6366f1">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=20261225a">
 
     <!-- Preload critical scripts -->
-    <link rel="preload" href="js/i18n.js" as="script">
-    <link rel="preload" href="js/app.js" as="script">
+    <link rel="preload" href="js/i18n.js?v=20261225a" as="script">
+    <link rel="preload" href="js/app.js?v=20261225a" as="script">
   <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
 <style>.db-help{max-width:640px;margin:32px auto;padding:0 16px;text-align:left;line-height:1.7;font-size:15px;color:inherit}.db-help h2{font-size:18px;line-height:1.4;margin:0 0 8px;color:inherit}.db-help p{margin:0 0 12px;color:inherit}</style>
 </head>
@@ -162,35 +162,35 @@
                     <div class="carousel-track">
                         <div class="carousel-card" style="--card-accent:#ef4444">
                             <span class="carousel-emoji">&#x2694;&#xFE0F;</span>
-                            <span class="carousel-name" data-i18n="carousel.fight">Fighter</span>
+                            <span class="carousel-name" data-i18n="type.fight.name">Pushing back</span>
                         </div>
                         <div class="carousel-card" style="--card-accent:#f59e0b">
                             <span class="carousel-emoji">&#x1F3C3;</span>
-                            <span class="carousel-name" data-i18n="carousel.flight">Flighter</span>
+                            <span class="carousel-name" data-i18n="type.flight.name">Getting away</span>
                         </div>
                         <div class="carousel-card" style="--card-accent:#6366f1">
                             <span class="carousel-emoji">&#x1F9CA;</span>
-                            <span class="carousel-name" data-i18n="carousel.freeze">Freezer</span>
+                            <span class="carousel-name" data-i18n="type.freeze.name">Freezing up</span>
                         </div>
                         <div class="carousel-card" style="--card-accent:#10b981">
                             <span class="carousel-emoji">&#x1F98C;</span>
-                            <span class="carousel-name" data-i18n="carousel.fawn">Fawner</span>
+                            <span class="carousel-name" data-i18n="type.fawn.name">Keeping the peace</span>
                         </div>
                         <div class="carousel-card" style="--card-accent:#ef4444">
                             <span class="carousel-emoji">&#x2694;&#xFE0F;</span>
-                            <span class="carousel-name" data-i18n="carousel.fight">Fighter</span>
+                            <span class="carousel-name" data-i18n="type.fight.name">Pushing back</span>
                         </div>
                         <div class="carousel-card" style="--card-accent:#f59e0b">
                             <span class="carousel-emoji">&#x1F3C3;</span>
-                            <span class="carousel-name" data-i18n="carousel.flight">Flighter</span>
+                            <span class="carousel-name" data-i18n="type.flight.name">Getting away</span>
                         </div>
                         <div class="carousel-card" style="--card-accent:#6366f1">
                             <span class="carousel-emoji">&#x1F9CA;</span>
-                            <span class="carousel-name" data-i18n="carousel.freeze">Freezer</span>
+                            <span class="carousel-name" data-i18n="type.freeze.name">Freezing up</span>
                         </div>
                         <div class="carousel-card" style="--card-accent:#10b981">
                             <span class="carousel-emoji">&#x1F98C;</span>
-                            <span class="carousel-name" data-i18n="carousel.fawn">Fawner</span>
+                            <span class="carousel-name" data-i18n="type.fawn.name">Keeping the peace</span>
                         </div>
                     </div>
                 </div>
@@ -210,7 +210,7 @@
                 <p class="time-estimate" data-i18n="intro.time_estimate">About 1 minute</p>
                 <p class="boundary-note" data-i18n="intro.boundary">This author-created activity is for private reflection. It does not diagnose stress, trauma, or any health condition.</p>
             </div>
-        <section class="db-help" aria-labelledby="help-title"><h2 id="help-title" data-i18n="help.title">What the four labels mean here</h2><p data-i18n="help.p1">Fight means pushing back, flight means getting away, freeze means getting stuck, and accommodating means keeping the peace by agreeing. Each of the eight scenes offers one of each, and the label you picked most is shown.</p><p data-i18n="help.p2">Most people use all four, depending on who is involved and what is at stake. Think of one recent moment that matches your top label and ask whether it helped. If it did not, choose one small thing to try next time, such as asking for ten minutes before you answer.</p></section>
+        <section class="db-help" aria-labelledby="help-title"><h2 id="help-title" data-i18n="help.title">What the four labels mean here</h2><p data-i18n="help.p1">Pushing back means meeting it head on, getting away means leaving, freezing up means getting stuck, and keeping the peace means agreeing to calm things down. Each of the eight scenes offers one of each. The result shows the response you picked most, the one that came second, and where a different scene changed your answer.</p><p data-i18n="help.p2">Most people use all four, depending on who is involved and what is at stake. Think of one recent moment that matches your top label and ask whether it helped. If it did not, choose one small thing to try next time, such as asking for ten minutes before you answer.</p></section>
 </div>
 
         <!-- QUESTION SCREEN -->
@@ -229,38 +229,6 @@
             </div>
         </div>
 
-        <!-- ANALYZING SCREEN -->
-        <div id="analyzing-screen" class="screen">
-            <div class="analyzing-content">
-                <div class="scan-visual">
-                    <svg class="scan-svg" viewBox="0 0 200 200" aria-hidden="true">
-                        <defs>
-                            <filter id="glow-scan">
-                                <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
-                                <feMerge>
-                                    <feMergeNode in="coloredBlur"/>
-                                    <feMergeNode in="SourceGraphic"/>
-                                </feMerge>
-                            </filter>
-                        </defs>
-                        <circle class="scan-ring ring1" cx="100" cy="100" r="80" fill="none" stroke="#6366f1" stroke-width="1" opacity="0.3" stroke-dasharray="10 5"/>
-                        <circle class="scan-ring ring2" cx="100" cy="100" r="60" fill="none" stroke="#818cf8" stroke-width="1" opacity="0.4" stroke-dasharray="8 4"/>
-                        <circle class="scan-ring ring3" cx="100" cy="100" r="40" fill="none" stroke="#6366f1" stroke-width="1.5" opacity="0.5" stroke-dasharray="6 3"/>
-                        <circle cx="100" cy="100" r="25" fill="none" stroke="#6366f1" stroke-width="2" filter="url(#glow-scan)"/>
-                        <text x="100" y="110" text-anchor="middle" font-size="28" fill="#6366f1" filter="url(#glow-scan)">&#x1F6A8;</text>
-                    </svg>
-                </div>
-                <h2 data-i18n="analyzing.title">Preparing your summary...</h2>
-                <div class="analyzing-progress">
-                    <div class="analyzing-bar">
-                        <div class="analyzing-fill" id="analyzing-fill"></div>
-                    </div>
-                    <span class="analyzing-percent" id="analyzing-percent">0%</span>
-                </div>
-                <p class="analyzing-detail" id="analyzing-detail" data-i18n="analyzing.scanning">Comparing your eight choices...</p>
-            </div>
-        </div>
-
         <!-- RESULT SCREEN -->
         <div id="result-screen" class="screen">
             <div class="result-content">
@@ -271,13 +239,14 @@
                         <span id="result-emoji" class="result-emoji"></span>
                     </div>
                     <p class="result-label" data-i18n="result.your_type">Your most-selected response</p>
-                    <h1 id="result-title" class="result-title"></h1>
-                    <p id="result-tagline" class="result-tagline"></p>
+                    <h1 id="result-title" class="result-title" tabindex="-1"></h1>
                 </div>
+
+                <div id="answer-reading" class="answer-reading" data-answer-reading></div>
 
                 <div class="result-description">
                     <p data-i18n="result.boundary">This summary only counts the choices you made here. It is not a diagnosis, a validated assessment, or proof of how you respond in every situation.</p>
-                    <p data-i18n="result.calculation">How it works: each answer adds one point to its displayed response label. The most-selected label is shown; ties use the first matching label.</p>
+                    <p data-i18n="result.calculation">How it works: each answer adds one point to the response it stands for. If responses are level, all of them are shown. The notes are written for the exact answers you picked, and your answers are not saved or sent.</p>
                 </div>
 
                 <a id="next-action" class="btn btn-primary primary-next" href="/stress-check/?lang=ko&amp;source=stress_response_result" data-i18n="button.next_action">Turn this reflection into a 3-step plan</a>
@@ -314,8 +283,8 @@
         </a>
     </footer>
 
-    <script src="js/i18n.js" defer></script>
-    <script src="js/app.js" defer></script>
+    <script src="js/i18n.js?v=20261225a" defer></script>
+    <script src="js/app.js?v=20261225a" defer></script>
     <script>
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('sw.js').catch(() => {});

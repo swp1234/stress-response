@@ -4,12 +4,14 @@ try {
     'use strict';
 
     var SUPPORTED = ['ko', 'en', 'ja', 'zh', 'es', 'pt', 'id', 'tr', 'de', 'fr', 'hi', 'ru'];
+    var LOCALE_VERSION = '20261225a';
 
     function I18n() {
         this.translations = {};
         this.supportedLanguages = SUPPORTED;
         this.currentLang = this.detectLanguage();
-        this.isLoading = false;
+        this.requested = this.currentLang;
+        this.inFlight = {};
     }
 
     I18n.prototype.detectLanguage = function() {
@@ -27,27 +29,40 @@ try {
 
     I18n.prototype.loadTranslations = function(lang) {
         var self = this;
-        if (self.isLoading) return Promise.resolve();
-        self.isLoading = true;
-        if (self.translations[lang]) {
-            self.isLoading = false;
-            return Promise.resolve(self.translations[lang]);
-        }
-        return fetch('js/locales/' + lang + '.json')
+        if (self.translations[lang]) return Promise.resolve(self.translations[lang]);
+        if (self.inFlight[lang]) return self.inFlight[lang];
+        self.inFlight[lang] = fetch('js/locales/' + lang + '.json?v=' + LOCALE_VERSION)
             .then(function(res) {
                 if (!res.ok) throw new Error('Failed: ' + lang);
                 return res.json();
             })
             .then(function(data) {
                 self.translations[lang] = data;
-                self.isLoading = false;
                 return data;
             })
             .catch(function(e) {
                 console.error('i18n load error:', e);
-                self.isLoading = false;
-                if (lang !== 'ko') return self.loadTranslations('ko');
+                return null;
+            })
+            .then(function(data) {
+                delete self.inFlight[lang];
+                return data;
             });
+        return self.inFlight[lang];
+    };
+
+    // The language changes only once its text is here, and the last request wins.
+    I18n.prototype.apply = function(lang) {
+        var self = this;
+        self.requested = lang;
+        return self.loadTranslations(lang).then(function(data) {
+            if (self.requested !== lang) return false;
+            if (!data) return false;
+            self.currentLang = lang;
+            self.updateUI();
+            self.updateLangButtons();
+            return true;
+        });
     };
 
     I18n.prototype.t = function(key) {
@@ -66,13 +81,12 @@ try {
 
     I18n.prototype.setLanguage = function(lang) {
         if (SUPPORTED.indexOf(lang) === -1) return Promise.resolve();
-        this.currentLang = lang;
-        localStorage.setItem('preferredLanguage', lang);
-        try { localStorage.setItem('app_language', lang); } catch (e) {}
-        var self = this;
-        return this.loadTranslations(lang).then(function() {
-            self.updateUI();
-            self.updateLangButtons();
+        return this.apply(lang).then(function(applied) {
+            if (!applied) return;
+            try {
+                localStorage.setItem('preferredLanguage', lang);
+                localStorage.setItem('app_language', lang);
+            } catch (e) {}
         });
     };
 
@@ -105,9 +119,8 @@ try {
 
     I18n.prototype.init = function() {
         var self = this;
-        return this.loadTranslations(this.currentLang).then(function() {
-            self.updateUI();
-            self.updateLangButtons();
+        return this.apply(this.currentLang).then(function(applied) {
+            if (!applied && !self.translations[self.currentLang]) return self.apply('ko');
         });
     };
 

@@ -19,12 +19,6 @@
     "time_estimate": "Etwa 1 Minute",
     "boundary": "Diese selbst erstellte Aktivität dient der privaten Reflexion. Sie diagnostiziert weder Stress, Trauma noch andere Gesundheitszustände."
   },
-  "carousel": {
-    "fight": "Kämpfer",
-    "flight": "Flüchter",
-    "freeze": "Erstarrer",
-    "fawn": "Anpasser"
-  },
   "button": {
     "start": "Meine Auswahl vergleichen",
     "retry": "Nochmal versuchen",
@@ -73,33 +67,25 @@
     "7c": "Kannst dich nicht entscheiden und schiebst es endlos auf",
     "7d": "Fragst alle, was sie denken, dass du tun solltest"
   },
-  "analyzing": {
-    "title": "Zusammenfassung wird erstellt...",
-    "scanning": "Deine acht Antworten werden verglichen..."
-  },
   "result": {
     "your_type": "Deine häufigste gewählte Reaktion",
     "boundary": "Diese Zusammenfassung zählt nur deine Auswahl hier. Sie ist keine Diagnose oder validierte Bewertung und beweist nicht, wie du in jeder Situation reagierst.",
-    "calculation": "Methode: Jede Antwort gibt dem angezeigten Reaktionslabel einen Punkt. Das häufigste wird gezeigt; bei Gleichstand gilt das zuerst passende Label.",
+    "calculation": "So wird gezählt: Jede Antwort gibt der Reaktion, für die sie steht, einen Punkt. Bei Gleichstand werden alle gleich häufigen Reaktionen gezeigt. Die Texte sind für genau die Antworten geschrieben, die du gewählt hast. Deine Antworten werden weder gespeichert noch gesendet.",
     "moreTests": "Mehr entdecken",
     "share": "Aktivität teilen"
   },
   "type": {
     "fight": {
-      "name": "Kämpfer",
-      "tagline": "Du hast direkte Konfrontation am häufigsten gewählt"
+      "name": "Dagegenhalten"
     },
     "flight": {
-      "name": "Flüchter",
-      "tagline": "Du hast Weggehen am häufigsten gewählt"
+      "name": "Weggehen"
     },
     "freeze": {
-      "name": "Erstarrer",
-      "tagline": "Du hast Innehalten am häufigsten gewählt"
+      "name": "Erstarren"
     },
     "fawn": {
-      "name": "Anpasser",
-      "tagline": "Du hast Entgegenkommen am häufigsten gewählt"
+      "name": "Nachgeben"
     }
   },
   "share": {
@@ -115,7 +101,160 @@
   },
   "help": {
     "title": "Was die vier Begriffe hier bedeuten",
-    "p1": "Kampf heißt dagegenhalten, Flucht heißt weggehen, Erstarren heißt feststecken und Anpassen heißt, durch Zustimmung Frieden zu halten. Jede der acht Szenen bietet alle vier, am Ende siehst du, was du am häufigsten gewählt hast.",
+    "p1": "Dagegenhalten heißt, die Sache auszutragen. Weggehen heißt, die Situation zu verlassen. Erstarren heißt, stecken zu bleiben. Nachgeben heißt, durch Zustimmung für Ruhe zu sorgen. Jede der acht Szenen bietet alle vier. Das Ergebnis zeigt deine häufigste Reaktion, die zweithäufigste und die Antworten, die sich mit der Szene geändert haben.",
     "p2": "Die meisten nutzen alle vier, je nachdem, wer beteiligt ist und worum es geht. Denk an einen aktuellen Moment, der zu deinem häufigsten Begriff passt, und frag dich, ob es geholfen hat. Wenn nicht, nimm dir für das nächste Mal etwas Kleines vor, etwa vor der Antwort um zehn Minuten zu bitten."
+  },
+  "reading": {
+    "scene": {
+      "s0": "Du wirst ungerecht kritisiert",
+      "s1": "Du bekommst eine unmögliche Frist",
+      "s2": "Ein Freund sagt kurzfristig ab",
+      "s3": "Ein Streit wird hitzig",
+      "s4": "Die Aufgaben stapeln sich",
+      "s5": "Jemand schneidet dich im Verkehr",
+      "s6": "Deine Arbeit wird hart kritisiert",
+      "s7": "Eine große Entscheidung steht an"
+    },
+    "setting": {
+      "sudden": "Ohne Vorwarnung: Kritik, geschnitten werden",
+      "people": "Zwischen Menschen: Absage, Streit",
+      "work": "Bei der Arbeit: Frist, Rückmeldung",
+      "self": "Mit dir allein: Aufgabenberg, große Entscheidung"
+    },
+    "head": {
+      "evidence": "Die Antworten hinter diesem Ergebnis",
+      "odd": "Die Antwort, die aus der Reihe fällt",
+      "settings": "Andere Umgebung, andere Antwort?",
+      "rest": "Die übrigen Antworten lesen",
+      "try": "Eine Sache für heute",
+      "even_title": "Alle vier, je zweimal"
+    },
+    "pair": {
+      "fight_flight": "Am häufigsten hast du dagegengehalten, an zweiter Stelle stand Weggehen. Du entscheidest schnell, ob sich der Zusammenstoß lohnt, und bleibst selten irgendwo dazwischen stehen.",
+      "fight_freeze": "Am häufigsten hast du dagegengehalten, an zweiter Stelle stand Erstarren. Hast du die Worte, kommen sie sofort. Fehlen sie, scheint auf einen Schlag alles auszugehen.",
+      "fight_fawn": "Am häufigsten hast du dagegengehalten, an zweiter Stelle stand Nachgeben. Du trennst offenbar, worüber sich ein Streit lohnt und was du laufen lässt, und bist beim Zweiten recht großzügig.",
+      "flight_fight": "Am häufigsten bist du weggegangen, an zweiter Stelle stand Dagegenhalten. Abstand ist dein erster Schritt, aber wo du nicht wegkannst oder nicht wegwillst, drehst du dich um und sagst es.",
+      "flight_freeze": "Am häufigsten bist du weggegangen, an zweiter Stelle stand Erstarren. Beides klärt im Moment selbst nichts, deshalb bleibt das Problem leicht für später liegen.",
+      "flight_fawn": "Am häufigsten bist du weggegangen, an zweiter Stelle stand Nachgeben. Nach außen glättest du die Lage, innerlich suchst du schon den Ausgang.",
+      "freeze_fight": "Am häufigsten bist du erstarrt, an zweiter Stelle stand Dagegenhalten. In einer Szene langes Schweigen, in einer anderen eine scharfe Antwort: Das kann für andere plötzlich wirken.",
+      "freeze_flight": "Am häufigsten bist du erstarrt, an zweiter Stelle stand Weggehen. Erst geht nichts, und sobald du dich wieder rühren kannst, wechselst du lieber den Ort, als anzuecken.",
+      "freeze_fawn": "Am häufigsten bist du erstarrt, an zweiter Stelle stand Nachgeben. So kann ein Gespräch nach den Wünschen der anderen enden, bevor du weißt, was du selbst denkst.",
+      "fawn_fight": "Am häufigsten hast du nachgegeben, an zweiter Stelle stand Dagegenhalten. Du lässt vieles durchgehen, aber wo du es nicht willst, ziehst du eine klare Grenze.",
+      "fawn_flight": "Am häufigsten hast du nachgegeben, an zweiter Stelle stand Weggehen. Im Gespräch sagst du, es sei in Ordnung, und wird es zu viel, gehst du still auf Abstand.",
+      "fawn_freeze": "Am häufigsten hast du nachgegeben, an zweiter Stelle stand Erstarren. Wo ein Nein stehen könnte, steht Zustimmung oder Schweigen, und andere merken vielleicht nie, dass es dich gestört hat."
+    },
+    "only": {
+      "fight": "In allen acht Szenen hast du dagegengehalten. Freund oder Chef, groß oder klein, du bist darauf zugegangen.",
+      "flight": "In allen acht Szenen bist du weggegangen. Menschen, Arbeit, Entscheidungen: Zuerst kam jedes Mal der Abstand.",
+      "freeze": "In allen acht Szenen bist du erstarrt. Ob Worte gefragt waren oder Taten, zuerst stand alles still.",
+      "fawn": "In allen acht Szenen hast du nachgegeben. Selbst wo du wusstest, dass du recht hast, kam zuerst die andere Seite."
+    },
+    "spread": {
+      "fight": "Am häufigsten hast du dagegengehalten, der Rest verteilt sich. Wo du nicht dagegengehalten hast, hast du jedes Mal einen anderen Weg genommen.",
+      "flight": "Am häufigsten bist du weggegangen, der Rest verteilt sich. In den Szenen, in denen du geblieben bist, gab es keinen festen Plan B.",
+      "freeze": "Am häufigsten bist du erstarrt, der Rest verteilt sich. Wo du nicht blockiert warst, hast du dich jedes Mal anders bewegt.",
+      "fawn": "Am häufigsten hast du nachgegeben, der Rest verteilt sich. Wo du nicht nachgegeben hast, kam je nach Szene eine andere Antwort."
+    },
+    "tie": {
+      "fight_flight": "Dagegenhalten und Weggehen kamen gleich oft vor. Mal hast du es ausgetragen, mal bist du gegangen. Sieh unten nach, was jeweils den Ausschlag gab.",
+      "fight_freeze": "Dagegenhalten und Erstarren kamen gleich oft vor. Das ist eine große Spanne: In manchen Szenen kommen die Worte sofort, in anderen gar nicht.",
+      "fight_fawn": "Dagegenhalten und Nachgeben kamen gleich oft vor. Das sind Gegensätze, deshalb zählt hier mehr, wer vor dir stand, als der Name der Reaktion.",
+      "flight_freeze": "Weggehen und Erstarren kamen gleich oft vor. Du hast den Ort gewechselt oder dich nicht mehr gerührt, und beides hat den Zusammenstoß aufgeschoben.",
+      "flight_fawn": "Weggehen und Nachgeben kamen gleich oft vor. Damit gar kein Streit entsteht, hast du mal den Raum verlassen und mal eingelenkt.",
+      "freeze_fawn": "Erstarren und Nachgeben kamen gleich oft vor. In beiden Fällen bleibt deine Meinung drinnen, und die anderen denken vielleicht, alles sei gut."
+    },
+    "even": "Du hast jede der vier Reaktionen genau zweimal gewählt. Ein einzelner Name passt nicht, und genau das ist das Ergebnis: Du hast deine Art zu reagieren mit der Szene gewechselt.",
+    "strength": {
+      "clear": "Keine andere Reaktion kam öfter als zweimal vor, die Neigung ist also deutlich.",
+      "close": "Der Vorsprung beträgt allerdings nur eine Antwort. Eine einzige andere Wahl, und oben könnte ein anderer Name stehen."
+    },
+    "odd": {
+      "once": "So hast du in den acht Szenen nur ein einziges Mal geantwortet.",
+      "few": "Diese Art Antwort kam seltener vor als deine häufigste.",
+      "none_same": "Alle acht Antworten zeigen in dieselbe Richtung, keine fällt heraus. Falls du neulich an einem Tag anders gehandelt hast, überleg, was da anders war.",
+      "none_level": "Deine häufigsten Reaktionen kamen gleich oft vor, deshalb sticht keine einzelne Antwort heraus."
+    },
+    "summary": {
+      "differ": "Dieselbe Person, ein anderer Ort, eine andere Reaktion. Vergleiche unten die Bereiche, in denen beide Antworten übereinstimmen.",
+      "same": "Wo beide Antworten übereinstimmen, ist es immer dieselbe Reaktion. Sie taucht also nicht nur an einem Ort auf.",
+      "one": "Nur in einem Bereich stimmen beide Antworten überein. Dort wirkt deine Reaktion gefestigt, sonst kam es auf die Umstände an.",
+      "none": "In allen vier Bereichen fielen deine zwei Antworten verschieden aus. Die Einzelheiten der Szene gaben eher den Ausschlag als der Bereich."
+    },
+    "same": {
+      "sudden_fight": "Du hast die Kritik sofort gekontert und beim Schneiden laut gehupt. Trifft dich etwas ohne Vorwarnung, ist die Reaktion schneller als der Gedanke.",
+      "sudden_flight": "Du bist auf Abstand gegangen, bei der Kritik und auch auf der Straße. Trifft dich etwas ohne Vorwarnung, wählst du Distanz statt Diskussion.",
+      "sudden_freeze": "Bei der Kritik und am Steuer bist du erstarrt. Trifft dich etwas ohne Vorwarnung, brauchst du Zeit, bevor du antworten kannst.",
+      "sudden_fawn": "Der Kritik hast du zugestimmt und das andere Auto vorgelassen. Je plötzlicher es kam, desto lieber war dir ein stilles Ende.",
+      "people_fight": "Du hast es dem Freund gesagt, der abgesagt hat, und auch im Streit nicht geschwiegen. Ärger zwischen Menschen schluckst du nicht herunter.",
+      "people_flight": "Nach der Absage hast du dir etwas anderes vorgenommen, im Streit bist du gegangen. Du kühlst mit Abstand ab, statt den Ärger auszusprechen.",
+      "people_freeze": "Bei der Absage und im Streit ging nichts mehr. Wenn dich jemand enttäuscht, kommen die Worte zuletzt.",
+      "people_fawn": "Du hast den Freund beruhigt und dich im Streit entschuldigt. Dass nichts zerbricht, war dir wichtiger als die eigene Enttäuschung.",
+      "work_fight": "Du hast der Frist widersprochen und der Kritik auch. Bei der Arbeit nimmst du nichts hin, was dich nicht überzeugt.",
+      "work_flight": "Nach der Frist hast du eine neue Stelle gesucht, nach der Kritik neue Projekte. Wird es bei der Arbeit rau, prüfst du zuerst den Ausgang.",
+      "work_freeze": "Vor der Frist und vor der Kritik blieben deine Hände stehen. Unter Druck ist bei der Arbeit das Anfangen am schwersten.",
+      "work_fawn": "Die Frist hast du lächelnd angenommen, nach der Kritik alles umgeschrieben. Bei der Arbeit trägst du die Last, ohne zu sagen, wie schwer sie ist.",
+      "self_fight": "Den Aufgabenberg und die große Entscheidung hast du mit Tempo genommen. Bei Dingen, die nur dich betreffen, stört dich das Offenlassen am meisten.",
+      "self_flight": "Den Aufgaben bist du mit Ablenkung ausgewichen, der Entscheidung durch Nichtdenken. Ausgewichen bist du dort, wo sonst niemand dabei war.",
+      "self_freeze": "Bei der Aufgabenliste und bei der Entscheidung bist du stecken geblieben. Je mehr Möglichkeiten, desto schwerer fällt der erste Griff.",
+      "self_fawn": "Bei deinen Aufgaben und bei deiner Entscheidung hast du zuerst andere gefragt. Selbst deine eigenen Themen beginnen mit dem, was andere wollen."
+    },
+    "mixed": {
+      "sudden": "Die Kritik und die Szene im Verkehr haben verschiedene Antworten bekommen. Mit Worten getroffen zu werden war für dich etwas anderes, als geschnitten zu werden.",
+      "people": "Absage und Streit haben verschiedene Antworten bekommen. Enttäuschung und Auseinandersetzung behandelst du nicht auf dieselbe Weise.",
+      "work": "Frist und Kritik haben verschiedene Antworten bekommen. Zu viel Arbeit und ein Urteil über deine Arbeit lösten Unterschiedliches aus.",
+      "self": "Aufgabenberg und Entscheidung haben verschiedene Antworten bekommen. Zu viel zu tun und nicht zu wissen, was du wählen sollst, waren zwei verschiedene Lasten."
+    },
+    "try": {
+      "sudden_fight": "Wenn es das nächste Mal in dir hochkocht, stell vor der Antwort eine Frage: „Welcher Teil kam bei dir so an?“",
+      "sudden_flight": "Auch wenn du gehst, lass einen Satz da: „Ich kann gerade nicht gut antworten. Reden wir heute Abend.“",
+      "sudden_freeze": "Merk dir einen Satz für den Fall, dass die Worte fehlen: „Ich denke darüber nach und melde mich.“",
+      "sudden_fawn": "Bevor du nachgibst, atme dreimal ruhig durch und frag dich, ob es wirklich in Ordnung ist.",
+      "people_fight": "Wenn du jemanden zur Rede stellen willst, fang mit deinem Gefühl an statt mit dem Fehler: „Ich hatte mich gefreut, deshalb war ich enttäuscht.“",
+      "people_flight": "Such dir ein Gespräch aus, dem du ausgewichen bist, und gib ihm einen Termin: „Reden wir morgen Mittag über gestern weiter?“",
+      "people_freeze": "Schreib den Satz, den du nicht sagen konntest, in eine Notiz. Ob du ihn abschickst, entscheidest du morgen.",
+      "people_fawn": "Häng an dein nächstes „Schon gut“ einen Satz an: „Schon gut, aber ein bisschen enttäuscht war ich.“",
+      "work_fight": "Gib deinem nächsten Einwand eine Alternative mit: „Freitag klappt nicht, aber den ersten Teil schaffe ich.“",
+      "work_flight": "Bevor du den Ausgang suchst, schreib eine Sache auf, die du dort ändern würdest, wo du bist, und wem du das sagst.",
+      "work_freeze": "Zerleg die festgefahrene Arbeit in Stücke von fünf Minuten und mach nur das erste. Datei öffnen und Titel tippen zählt.",
+      "work_fawn": "Sag zur nächsten Bitte nicht sofort Ja, sondern: „Ich schaue in meinen Kalender und sage dir in einer Stunde Bescheid.“",
+      "self_fight": "Trag heute zuerst deine Pause ein. Steht eine Entscheidung an, heb dir das endgültige Ja für morgen früh auf.",
+      "self_flight": "Stell für eine aufgeschobene Sache einen Timer auf zehn Minuten und erlaub dir, beim Klingeln aufzuhören.",
+      "self_freeze": "Lass nur zwei Möglichkeiten übrig und streich heute eine davon. Die andere musst du deshalb noch nicht umsetzen.",
+      "self_fawn": "Schreib deine eigene Antwort in einer Zeile auf, bevor du jemanden fragst. Frag danach nur eine Person."
+    },
+    "read": {
+      "s0_fight": "Einen ungerechten Vorwurf rückst du sofort zurecht. Bei dem Tempo erfährst du vielleicht erst später, was die andere Seite missverstanden hat.",
+      "s0_flight": "Du hast beschlossen, dir das nicht weiter anzuhören. Das schützt dich, aber deine Sicht bleibt unausgesprochen.",
+      "s0_freeze": "Es war ungerecht, und trotzdem kamen keine Worte. Die passende Antwort fällt einem oft erst ein, wenn der Moment vorbei ist.",
+      "s0_fawn": "Du wusstest, dass es nicht stimmt, und hast ein ruhiges Ende gewählt. Die andere Person geht vielleicht mit dem Gefühl, recht gehabt zu haben.",
+      "s1_fight": "Was nicht geht, geht nicht, und das sagst du auch. Es liest sich als Weigerung, einen unmöglichen Zeitplan allein zu tragen.",
+      "s1_flight": "Statt mit dem Chef zu reden, hast du dir andere Türen angesehen. Dir ist der Ärger klar, dein Chef ahnt vielleicht nichts davon.",
+      "s1_freeze": "Du wusstest nicht, wo du anfangen sollst, also fing nichts an. Das wirkt weniger wie Faulheit und mehr so, als sähe die Arbeit aus wie ein einziger Block.",
+      "s1_fawn": "Du hast mit einem Lächeln zugesagt und wusstest, dass es zu viel ist. Dass es eng wird, sagst du vielleicht erst kurz vor Schluss.",
+      "s2_fight": "Du sprichst es an, wenn jemand eine Verabredung leichtnimmt. Es zeigt auch, dass du dir diese Zeit extra freigehalten hattest.",
+      "s2_flight": "Du hast die Lücke gefüllt, bevor die Enttäuschung Platz fand. Der Tag war gerettet, aber dein Freund weiß vielleicht nicht, dass es dich getroffen hat.",
+      "s2_freeze": "Als die Verabredung wegfiel, kam dir nichts anderes in den Sinn. Du hattest wohl einen guten Teil des Tages an dieses Treffen gehängt.",
+      "s2_fawn": "Du hast deinem Freund das schlechte Gewissen genommen, bevor du auf deine Enttäuschung geschaut hast. Ob es wirklich in Ordnung war, ist eine zweite Frage wert.",
+      "s3_fight": "In dem Moment fühlte sich Nachgeben wie Verlieren an. Je lauter es wird, desto undeutlicher wird, was du eigentlich sagen wolltest.",
+      "s3_flight": "Du hast abgebrochen, bevor es größer wurde. Kommst du zurück und redest zu Ende, war es eine Pause. Sonst bleibt es offen.",
+      "s3_freeze": "Du hast dich geschützt, indem du dichtgemacht hast. Für die andere Person sieht das womöglich nach einer Mauer aus und nicht nach Bedenkzeit.",
+      "s3_fawn": "Den Streit zu beenden war dir wichtiger, als recht zu haben. Kommt dasselbe Thema wieder, fühlt sich die Entschuldigung vielleicht unfair an.",
+      "s4_fight": "Du schiebst den Berg mit Kraft weg. Die Liste wird kürzer, und als Erstes fällt die Pause weg.",
+      "s4_flight": "Du hast von einer Liste weggeschaut, die zu viel war. Du konntest kurz Luft holen, aber die Liste steht noch da und wirkt beim nächsten Blick vielleicht schwerer.",
+      "s4_freeze": "Alles sah dringend aus, also hast du nichts ausgewählt. Die fehlende Reihenfolge war vielleicht schwerer als die Menge.",
+      "s4_fawn": "Du hattest selbst genug zu tun und hast trotzdem den Bedarf der anderen nach vorn gestellt. Deine Liste sieht abends vielleicht noch genauso aus.",
+      "s5_fight": "Der Schreck wurde sofort laut. Du wolltest, dass die Person im anderen Auto merkt, wie gefährlich das war.",
+      "s5_flight": "Statt zu gewinnen oder zu streiten, hast du eine Strecke ohne dieses Auto gewählt. Ein kleiner Umweg ist dir die Ruhe wert.",
+      "s5_freeze": "Deine Hände waren noch fest am Lenkrad, als das Auto längst weg war. Hier kam der Schreck vor der Wut.",
+      "s5_fawn": "Du hast keinen Grund gesehen, dich mit einer fremden Person zu messen. Das ist nah an dem Gedanken: Die wird es wohl eilig haben.",
+      "s6_fight": "Du erklärst, dass deine Entscheidungen Gründe hatten. Steckt in der harten Kritik ein brauchbarer Satz, überhört man ihn in dem Moment leicht.",
+      "s6_flight": "Du hast dein Herz aus der kritisierten Arbeit gezogen und etwas Neues gesucht. Was zu verbessern gewesen wäre, bleibt vielleicht offen.",
+      "s6_freeze": "Du hast dieselben Zeilen noch einmal gelesen, und nichts kam an. Vielleicht hat dich der Ton vor dem Inhalt erreicht.",
+      "s6_fawn": "Du hast alles geändert, nicht nur die kritisierte Stelle. Vielleicht sind auch Sätze verschwunden, die dir gefallen haben.",
+      "s7_fight": "Du entscheidest lieber und stehst dafür ein, als lange abzuwägen. Was du erst danach erfährst, dringt vielleicht schwer zu dir durch.",
+      "s7_flight": "Solange du nicht daran denkst, scheint noch nichts entschieden werden zu müssen. Gibt es einen Termin, entscheidet aber die Zeit für dich.",
+      "s7_freeze": "Was du mit der Wahl verlieren würdest, sah groß aus. Mehr Informationen allein hätten es vielleicht nicht gelöst.",
+      "s7_fawn": "Du sammelst Meinungen, statt allein zu entscheiden. Je mehr es werden, desto schwerer findest du vielleicht heraus, was du selbst willst."
+    }
   }
 }

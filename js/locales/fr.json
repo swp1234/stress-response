@@ -19,12 +19,6 @@
     "time_estimate": "Environ 1 minute",
     "boundary": "Cette activité originale sert à la réflexion privée. Elle ne diagnostique ni stress, ni traumatisme, ni problème de santé."
   },
-  "carousel": {
-    "fight": "Combattant",
-    "flight": "Fuyard",
-    "freeze": "Gelé",
-    "fawn": "Soumis"
-  },
   "button": {
     "start": "Comparer mes choix",
     "retry": "Réessayer",
@@ -73,33 +67,25 @@
     "7c": "Ne pouvez pas choisir et reportez indéfiniment",
     "7d": "Demandez à tout le monde ce qu'ils pensent que vous devriez faire"
   },
-  "analyzing": {
-    "title": "Préparation du résumé...",
-    "scanning": "Comparaison de vos huit choix..."
-  },
   "result": {
     "your_type": "Votre réponse la plus choisie",
     "boundary": "Ce résumé compte uniquement vos choix ici. Ce n’est ni un diagnostic ni une évaluation validée, et il ne prouve pas vos réactions dans toutes les situations.",
-    "calculation": "Méthode : chaque réponse ajoute un point à l’étiquette affichée. La plus choisie apparaît ; en cas d’égalité, la première correspondance est utilisée.",
+    "calculation": "Méthode : chaque réponse ajoute un point à la réaction qu’elle représente. En cas d’égalité, toutes les réactions concernées sont affichées. Les textes sont écrits pour les réponses précises que vous avez choisies, et vos réponses ne sont ni enregistrées ni envoyées.",
     "moreTests": "Explorer plus",
     "share": "Partager cette activité"
   },
   "type": {
     "fight": {
-      "name": "Combattant",
-      "tagline": "Vous avez le plus souvent choisi d’affronter directement"
+      "name": "Tenir tête"
     },
     "flight": {
-      "name": "Fuyard",
-      "tagline": "Vous avez le plus souvent choisi de quitter la situation"
+      "name": "S’éloigner"
     },
     "freeze": {
-      "name": "Gelé",
-      "tagline": "Vous avez le plus souvent choisi de faire une pause"
+      "name": "Se figer"
     },
     "fawn": {
-      "name": "Soumis",
-      "tagline": "Vous avez le plus souvent choisi de vous adapter aux autres"
+      "name": "S’adapter"
     }
   },
   "share": {
@@ -115,7 +101,160 @@
   },
   "help": {
     "title": "Ce que signifient ici les quatre réactions",
-    "p1": "Combattre, c’est tenir tête ; fuir, c’est s’éloigner ; se figer, c’est rester bloqué ; s’adapter, c’est préserver la paix en acquiesçant. Chacune des huit scènes propose les quatre, et la réaction la plus choisie s’affiche à la fin.",
+    "p1": "Tenir tête, c’est affronter ; s’éloigner, c’est quitter la situation ; se figer, c’est rester bloqué ; s’adapter, c’est apaiser en acquiesçant. Chacune des huit scènes propose les quatre. Le résultat montre votre réaction la plus fréquente, la deuxième, et les réponses qui ont changé avec la scène.",
     "p2": "La plupart des gens utilisent les quatre, selon la personne et l’enjeu. Repensez à un moment récent qui ressemble à votre réaction principale et demandez-vous si elle a aidé. Sinon, choisissez un petit geste pour la prochaine fois, comme demander dix minutes avant de répondre."
+  },
+  "reading": {
+    "scene": {
+      "s0": "On vous critique injustement",
+      "s1": "On vous donne un délai impossible",
+      "s2": "Un ami annule à la dernière minute",
+      "s3": "Une dispute s’enflamme",
+      "s4": "Les tâches s’accumulent",
+      "s5": "On vous coupe la route",
+      "s6": "Votre travail est durement critiqué",
+      "s7": "Une grande décision se présente"
+    },
+    "setting": {
+      "sudden": "Sans prévenir : critique, queue de poisson",
+      "people": "Avec les autres : annulation, dispute",
+      "work": "Au travail : délai, critiques",
+      "self": "Face à vous-même : tâches, grande décision"
+    },
+    "head": {
+      "evidence": "Les réponses derrière ce résultat",
+      "odd": "La réponse qui sort du lot",
+      "settings": "Autre situation, autre réponse ?",
+      "rest": "Lire vos autres réponses",
+      "try": "Une chose à essayer aujourd’hui",
+      "even_title": "Les quatre, deux fois chacune"
+    },
+    "pair": {
+      "fight_flight": "Vous avez surtout tenu tête, et s’éloigner vient en deuxième. Vous décidez vite si le choc en vaut la peine et restez rarement entre les deux.",
+      "fight_freeze": "Vous avez surtout tenu tête, et se figer vient en deuxième. Quand les mots sont là, ils sortent aussitôt ; quand ils manquent, tout semble s’éteindre d’un coup.",
+      "fight_fawn": "Vous avez surtout tenu tête, et s’adapter vient en deuxième. Vous semblez trier ce qui mérite une discussion et ce que vous laissez passer, avec une vraie générosité pour le second tas.",
+      "flight_fight": "S’éloigner revient le plus souvent, et tenir tête vient en deuxième. L’éloignement est votre premier geste, mais si vous ne pouvez pas partir, ou ne le voulez pas, vous vous retournez et vous parlez.",
+      "flight_freeze": "S’éloigner revient le plus souvent, et se figer vient en deuxième. Aucune des deux réactions ne règle les choses sur le moment, et le problème reste facilement pour plus tard.",
+      "flight_fawn": "S’éloigner revient le plus souvent, et s’adapter vient en deuxième. En surface, vous arrondissez les angles ; au fond, vous cherchez déjà la sortie.",
+      "freeze_fight": "Se figer revient le plus souvent, et tenir tête vient en deuxième. Un long silence dans une scène, une réplique vive dans une autre : pour votre entourage, cela peut paraître soudain.",
+      "freeze_flight": "Se figer revient le plus souvent, et s’éloigner vient en deuxième. D’abord plus rien ne bouge, puis, dès que c’est possible, vous changez d’endroit plutôt que d’affronter.",
+      "freeze_fawn": "Se figer revient le plus souvent, et s’adapter vient en deuxième. L’échange peut se terminer selon les souhaits de l’autre avant que vous sachiez ce que vous en pensez.",
+      "fawn_fight": "S’adapter revient le plus souvent, et tenir tête vient en deuxième. Vous cédez sur beaucoup de choses, mais là où vous ne cédez pas, la limite est nette.",
+      "fawn_flight": "S’adapter revient le plus souvent, et s’éloigner vient en deuxième. En face, vous dites que tout va bien, puis vous prenez vos distances sans bruit quand c’est trop.",
+      "fawn_freeze": "S’adapter revient le plus souvent, et se figer vient en deuxième. Là où un « non » aurait sa place, il y a un accord ou un silence, et l’autre peut ne jamais savoir que cela vous gênait."
+    },
+    "only": {
+      "fight": "Vous avez tenu tête dans les huit scènes. Ami ou patron, grande ou petite affaire, vous y êtes allé de front.",
+      "flight": "Vous avez choisi de vous éloigner dans les huit scènes. Les gens, le travail, les décisions : chaque fois, la distance d’abord.",
+      "freeze": "Vous avez choisi de vous figer dans les huit scènes. Qu’il faille parler ou agir, tout s’est d’abord arrêté.",
+      "fawn": "Vous avez choisi de vous adapter dans les huit scènes. Même quand vous pensiez avoir raison, vous avez d’abord ménagé l’autre."
+    },
+    "spread": {
+      "fight": "Tenir tête revient le plus souvent, et le reste se disperse. Quand vous n’avez pas voulu affronter, vous avez fait autrement à chaque fois.",
+      "flight": "S’éloigner revient le plus souvent, et le reste se disperse. Dans les autres scènes, aucun plan B ne s’impose.",
+      "freeze": "Se figer revient le plus souvent, et le reste se disperse. Là où rien ne vous a bloqué, vous avez agi différemment d’une scène à l’autre.",
+      "fawn": "S’adapter revient le plus souvent, et le reste se disperse. Là où vous n’avez pas cédé, la réponse a changé avec la scène."
+    },
+    "tie": {
+      "fight_flight": "Tenir tête et s’éloigner sont à égalité. Tantôt vous avez affronté, tantôt vous avez quitté les lieux : regardez plus bas ce qui a fait pencher chaque scène.",
+      "fight_freeze": "Tenir tête et se figer sont à égalité. L’écart est grand : des mots immédiats dans certaines scènes, aucun dans d’autres.",
+      "fight_fawn": "Tenir tête et s’adapter sont à égalité. Ce sont deux contraires, alors la personne en face compte ici plus que le nom de la réaction.",
+      "flight_freeze": "S’éloigner et se figer sont à égalité. Partir ou rester cloué sur place : dans les deux cas, l’affrontement est remis à plus tard.",
+      "flight_fawn": "S’éloigner et s’adapter sont à égalité. Pour éviter que la dispute commence, vous avez parfois quitté la pièce et parfois cédé.",
+      "freeze_fawn": "Se figer et s’adapter sont à égalité. Dans les deux cas, votre avis reste à l’intérieur, et l’autre peut croire que tout va bien."
+    },
+    "even": "Vous avez choisi chacune des quatre réactions exactement deux fois. Aucun nom ne suffit, et c’est bien le résultat : vous avez changé de méthode selon la scène.",
+    "strength": {
+      "clear": "Aucune autre réaction ne dépasse deux fois : la tendance est nette.",
+      "close": "Mais l’avance n’est que d’une réponse. Un seul choix différent, et le titre aurait pu changer."
+    },
+    "odd": {
+      "once": "Vous n’avez répondu ainsi qu’une seule fois dans les huit scènes.",
+      "few": "Ce type de réponse est revenu moins souvent que votre réaction principale.",
+      "none_same": "Vos huit réponses vont toutes dans le même sens, aucune ne détonne. Si vous avez agi autrement un jour récent, demandez-vous ce qui était différent.",
+      "none_level": "Vos réactions principales sont revenues autant de fois l’une que l’autre, donc aucune réponse ne se détache."
+    },
+    "summary": {
+      "differ": "Même personne, autre endroit, autre réaction. Comparez ci-dessous les situations où vos deux réponses concordent.",
+      "same": "Partout où vos deux réponses concordent, c’est la même réaction. Elle ne se limite donc pas à un seul endroit.",
+      "one": "Une seule situation a reçu deux fois la même réaction. Là, elle semble installée ; ailleurs, tout dépendait des détails.",
+      "none": "Dans les quatre situations, vos deux réponses diffèrent. Les détails de la scène ont compté plus que le contexte."
+    },
+    "same": {
+      "sudden_fight": "Vous avez répliqué à la critique comme au conducteur. Quand quelque chose arrive sans prévenir, la réaction passe avant la réflexion.",
+      "sudden_flight": "Vous avez mis de la distance avec la personne qui critiquait, puis avec le conducteur. Quand quelque chose arrive sans prévenir, vous préférez l’écart à la discussion.",
+      "sudden_freeze": "Devant la critique comme au volant, vous avez choisi de vous figer. Quand quelque chose arrive sans prévenir, il vous faut du temps avant de répondre.",
+      "sudden_fawn": "Vous avez donné raison à la critique et laissé passer le conducteur. Plus c’était soudain, plus vous vouliez en finir calmement.",
+      "people_fight": "Vous avez parlé à l’ami qui annulait et tenu bon dans la dispute. Entre personnes, vous n’enterrez pas ce qui vous a blessé.",
+      "people_flight": "Après l’annulation, vous avez prévu autre chose ; pendant la dispute, vous avez quitté la pièce. Vous laissez retomber à distance plutôt que d’en parler.",
+      "people_freeze": "Devant l’annulation et dans la dispute, tout s’est arrêté. Quand quelqu’un vous déçoit, les mots arrivent en dernier.",
+      "people_fawn": "Vous avez rassuré votre ami et présenté des excuses dans la dispute. Préserver le lien est passé avant votre propre déception.",
+      "work_fight": "Vous avez contesté le délai et les critiques. Au travail, vous n’acceptez pas ce qui ne vous semble pas justifié.",
+      "work_flight": "Après le délai, vous avez cherché un autre emploi ; après les critiques, d’autres projets. Quand le travail devient rude, vous repérez d’abord la sortie.",
+      "work_freeze": "Devant le délai comme devant les critiques, vos mains se sont arrêtées. Sous pression au travail, commencer est le plus dur.",
+      "work_fawn": "Vous avez accepté le délai en souriant et tout réécrit après les critiques. Au travail, vous portez la charge sans dire combien elle pèse.",
+      "self_fight": "Vous avez réglé les tâches et la grande décision par la vitesse. Pour ce qui ne dépend que de vous, laisser les choses ouvertes vous coûte davantage.",
+      "self_flight": "Vous avez esquivé les tâches en vous distrayant et la décision en n’y pensant pas. L’esquive est venue quand personne d’autre n’était là.",
+      "self_freeze": "Devant la liste comme devant la décision, vous n’avez pas pu choisir. Plus il y a d’options, plus la première est difficile à saisir.",
+      "self_fawn": "Pour vos tâches comme pour votre décision, vous avez d’abord interrogé les autres. Même vos propres sujets commencent par ce qu’ils veulent."
+    },
+    "mixed": {
+      "sudden": "La critique et le conducteur ont reçu des réponses différentes. Être visé par des mots et se faire couper la route, ce n’était pas la même chose pour vous.",
+      "people": "L’annulation et la dispute ont reçu des réponses différentes. Vous ne traitez pas une déception comme un affrontement.",
+      "work": "Le délai et les critiques ont reçu des réponses différentes. Trop de travail et un jugement sur votre travail n’ont pas provoqué la même réaction.",
+      "self": "Les tâches et la décision ont reçu des réponses différentes. Avoir trop à faire et ne pas savoir que choisir étaient deux poids distincts."
+    },
+    "try": {
+      "sudden_fight": "La prochaine fois que la colère monte, posez une question avant de répondre : « Quelle partie vous a donné cette impression ? »",
+      "sudden_flight": "Même si vous partez, laissez une phrase : « Je ne peux pas bien répondre maintenant, parlons-en ce soir. »",
+      "sudden_freeze": "Gardez une phrase prête pour les moments sans mots : « Je réfléchis et je reviens vers vous. »",
+      "sudden_fawn": "Avant de céder, respirez lentement trois fois et demandez-vous si cela vous convient vraiment.",
+      "people_fight": "Quand vous voulez faire un reproche, commencez par votre ressenti : « Je me réjouissais de ce moment, alors ça m’a fait de la peine. »",
+      "people_flight": "Choisissez une conversation que vous avez esquivée et fixez-lui un moment : « On finit d’en parler demain midi ? »",
+      "people_freeze": "Écrivez en une ligne ce que vous n’avez pas pu dire. Vous déciderez demain de l’envoyer ou non.",
+      "people_fawn": "Ajoutez une phrase à votre prochain « ce n’est pas grave » : « Ce n’est pas grave, mais ça m’a un peu déçu. »",
+      "work_fight": "Joignez une solution à votre prochaine objection : « Vendredi, ce n’est pas possible, mais je peux rendre la première partie. »",
+      "work_flight": "Avant de chercher la sortie, notez une chose que vous changeriez là où vous êtes, et à qui vous en parleriez.",
+      "work_freeze": "Découpez le travail bloqué en morceaux de cinq minutes et ne faites que le premier. Ouvrir le fichier et taper un titre, ça compte.",
+      "work_fawn": "Ne dites pas oui tout de suite à la prochaine demande. Essayez : « Je regarde mon planning et je vous réponds dans une heure. »",
+      "self_fight": "Aujourd’hui, réservez d’abord votre pause. S’il y a une décision à prendre, gardez le oui définitif pour demain matin.",
+      "self_flight": "Réglez un minuteur de dix minutes pour une chose repoussée, et autorisez-vous à arrêter quand il sonne.",
+      "self_freeze": "Ne gardez que deux options et rayez-en une aujourd’hui. Rien ne vous oblige à réaliser celle qui reste.",
+      "self_fawn": "Écrivez votre propre réponse en une ligne avant d’interroger qui que ce soit. Ensuite, demandez à une seule personne."
+    },
+    "read": {
+      "s0_fight": "Vous rectifiez aussitôt un reproche injuste. À cette vitesse, vous n’apprendrez peut-être que plus tard ce que l’autre avait mal compris.",
+      "s0_flight": "Vous avez décidé de ne pas rester là à encaisser. Cela vous protège, mais votre version des faits n’est pas dite.",
+      "s0_freeze": "C’était injuste, et pourtant aucun mot n’est venu. La réplique voulue surgit souvent une fois le moment passé.",
+      "s0_fawn": "Vous saviez que c’était faux et vous avez choisi une fin tranquille. L’autre peut repartir en pensant avoir eu raison.",
+      "s1_fight": "Ce qui est impossible, vous le dites. Cela se lit comme un refus de porter en solitaire un calendrier intenable.",
+      "s1_flight": "Vous avez regardé ailleurs sans en parler à votre patron. Pour vous le problème est clair ; lui n’en sait peut-être rien.",
+      "s1_freeze": "Vous ne voyiez pas par où commencer, alors rien n’a commencé. C’est moins de la paresse qu’un travail qui semble fait d’un seul bloc.",
+      "s1_fawn": "Vous avez dit oui avec le sourire en sachant que c’était trop. « Je n’y arrive pas » ne sortira peut-être que juste avant l’échéance.",
+      "s2_fight": "Vous le dites quand on prend un rendez-vous à la légère. C’est aussi le signe que vous aviez gardé ce temps pour l’autre.",
+      "s2_flight": "Vous avez rempli le vide avant que la déception s’installe. La journée est sauvée, mais votre ami ignore peut-être que cela vous a touché.",
+      "s2_freeze": "Le rendez-vous disparu, rien d’autre ne vous est venu. Vous aviez sans doute accroché une bonne part de la journée à ce moment.",
+      "s2_fawn": "Vous avez allégé la gêne de votre ami avant de regarder votre déception. Était-ce vraiment sans importance ? La question mérite d’être reposée.",
+      "s3_fight": "À ce moment-là, reculer ressemblait à perdre. Plus le ton monte, plus ce que vous vouliez dire au départ devient flou.",
+      "s3_flight": "Vous avez coupé court avant que cela grossisse. Si vous revenez finir la discussion, c’était une pause ; sinon, elle reste ouverte.",
+      "s3_freeze": "Vous fermer vous a protégé. L’autre peut y voir un mur plutôt qu’un temps de réflexion.",
+      "s3_fawn": "Mettre fin à la dispute comptait plus qu’avoir raison. Si le même sujet revient, ces excuses pourraient vous sembler injustes.",
+      "s4_fight": "Vous poussez la pile à la force du poignet. La liste raccourcit, et le repos est le premier rayé.",
+      "s4_flight": "Vous avez détourné les yeux d’une liste trop lourde. Vous avez soufflé, mais elle n’a pas bougé et pourra peser davantage la prochaine fois.",
+      "s4_freeze": "Tout semblait urgent, alors rien n’a été choisi. L’absence d’ordre était peut-être plus pénible que la quantité.",
+      "s4_fawn": "Vous aviez déjà trop à faire et vous avez quand même fait passer les besoins des autres en premier. Votre liste sera peut-être intacte ce soir.",
+      "s5_fight": "La peur est sortie tout de suite en bruit. Il fallait que l’autre conducteur sache que c’était dangereux.",
+      "s5_flight": "Plutôt que gagner ou discuter, vous avez pris une route sans cette voiture. Un petit détour vaut bien la tranquillité.",
+      "s5_freeze": "La voiture était déjà loin et vos mains restaient crispées. Ici, la frayeur est arrivée avant la colère.",
+      "s5_fawn": "Vous n’avez pas vu l’intérêt de rivaliser avec un inconnu. C’est presque se dire : « Il doit être pressé. »",
+      "s6_fight": "Vous expliquez que vos choix avaient des raisons. S’il y avait une phrase utile dans ces critiques, elle est facile à manquer sur le moment.",
+      "s6_flight": "Vous avez retiré votre cœur du travail critiqué pour le placer ailleurs. Ce qu’il fallait corriger restera peut-être inconnu.",
+      "s6_freeze": "Vous avez relu les mêmes lignes sans que rien n’entre. Le ton vous a peut-être atteint avant le contenu.",
+      "s6_fawn": "Vous avez tout changé, pas seulement la partie critiquée. Des phrases que vous aimiez ont peut-être disparu avec le reste.",
+      "s7_fight": "Vous préférez décider et assumer plutôt que peser longtemps. Une information arrivée après coup peut être difficile à entendre.",
+      "s7_flight": "Tant que vous n’y pensez pas, rien ne semble encore à décider. Mais s’il y a une date, le temps choisira à votre place.",
+      "s7_freeze": "Ce que vous perdriez en choisissant vous a paru grand. Des informations en plus n’auraient peut-être pas suffi.",
+      "s7_fawn": "Vous rassemblez les avis au lieu de décider en solitaire. Plus il y en a, plus votre propre envie peut être difficile à retrouver."
+    }
   }
 }
