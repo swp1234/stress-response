@@ -1,12 +1,12 @@
 const CACHE_PREFIX = 'stress-response-';
-const CACHE_NAME = 'stress-response-v9-wording';
+const CACHE_NAME = 'stress-response-v10-preview';
 const APP_PATH = '/stress-response/';
 const urlsToCache = [
   './',
   './index.html',
-  './css/style.css?v=20261225w',
-  './js/app.js?v=20261225w',
-  './js/i18n.js?v=20261225w',
+  './css/style.css?v=20261225x',
+  './js/app.js?v=20261225x',
+  './js/i18n.js?v=20261225x',
   './icon-192.svg'
 ];
 

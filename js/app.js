@@ -435,7 +435,7 @@ class StressResponseApp {
         const shareData = {
             title: t('meta.og_title'),
             text: t('share.text'),
-            url: 'https://dopabrain.com/stress-response/'
+            url: 'https://dopabrain.com/stress-response/?lang=' + document.documentElement.lang
         };
         try {
             if (navigator.share) {
