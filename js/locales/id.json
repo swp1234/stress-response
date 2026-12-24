@@ -1,10 +1,10 @@
 {
   "meta": {
-    "page_title": "Pilihan saat stres | DopaBrain",
+    "page_title": "Tes Respons Stres - Fight, Flight, Freeze, atau Fawn? | DopaBrain",
     "description": "Bandingkan pilihan Anda dalam delapan situasi sehari-hari yang menekan. Ini refleksi pribadi, bukan diagnosis atau penilaian tervalidasi.",
-    "og_title": "Pilihan saat stres",
+    "og_title": "Tes Respons Stres - Fight, Flight, Freeze, atau Fawn?",
     "og_description": "Bandingkan pilihan Anda dalam delapan situasi sehari-hari yang menekan. Ini refleksi pribadi, bukan diagnosis atau penilaian tervalidasi.",
-    "twitter_title": "Pilihan saat stres",
+    "twitter_title": "Tes Respons Stres - Fight, Flight, Freeze, atau Fawn?",
     "twitter_description": "Bandingkan pilihan Anda dalam delapan situasi sehari-hari yang menekan. Ini refleksi pribadi, bukan diagnosis atau penilaian tervalidasi."
   },
   "app": {
@@ -12,7 +12,7 @@
     "loading": "Memuat..."
   },
   "intro": {
-    "title": "Pilihan saat stres",
+    "title": "Tes Respons Stres",
     "subtitle": "Menghadapi, pergi, berhenti, atau menyesuaikan diri?",
     "feature_types": "4 label respons",
     "feature_questions": "8 situasi sehari-hari",

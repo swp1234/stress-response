@@ -1,10 +1,10 @@
 {
   "meta": {
-    "page_title": "Entscheidungen unter Stress | DopaBrain",
+    "page_title": "Stressreaktions-Test - Kampf, Flucht, Erstarren oder Anpassen? | DopaBrain",
     "description": "Vergleiche deine Entscheidungen in acht stressigen Alltagssituationen. Eine private Reflexion, keine Diagnose oder validierte Bewertung.",
-    "og_title": "Entscheidungen unter Stress",
+    "og_title": "Stressreaktions-Test - Kampf, Flucht, Erstarren oder Anpassen?",
     "og_description": "Vergleiche deine Entscheidungen in acht stressigen Alltagssituationen. Eine private Reflexion, keine Diagnose oder validierte Bewertung.",
-    "twitter_title": "Entscheidungen unter Stress",
+    "twitter_title": "Stressreaktions-Test - Kampf, Flucht, Erstarren oder Anpassen?",
     "twitter_description": "Vergleiche deine Entscheidungen in acht stressigen Alltagssituationen. Eine private Reflexion, keine Diagnose oder validierte Bewertung."
   },
   "app": {
@@ -12,7 +12,7 @@
     "loading": "Laden..."
   },
   "intro": {
-    "title": "Entscheidungen unter Stress",
+    "title": "Stressreaktions-Test",
     "subtitle": "Konfrontieren, weggehen, innehalten oder entgegenkommen?",
     "feature_types": "4 Reaktionslabels",
     "feature_questions": "8 Alltagssituationen",

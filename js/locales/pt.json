@@ -1,10 +1,10 @@
 {
   "meta": {
-    "page_title": "Escolhas diante do estresse | DopaBrain",
+    "page_title": "Teste de resposta ao estresse - lutar, fugir, travar ou agradar? | DopaBrain",
     "description": "Compare suas escolhas em oito situações cotidianas estressantes. É uma reflexão privada, não um diagnóstico ou avaliação validada.",
-    "og_title": "Escolhas diante do estresse",
+    "og_title": "Teste de resposta ao estresse - lutar, fugir, travar ou agradar?",
     "og_description": "Compare suas escolhas em oito situações cotidianas estressantes. É uma reflexão privada, não um diagnóstico ou avaliação validada.",
-    "twitter_title": "Escolhas diante do estresse",
+    "twitter_title": "Teste de resposta ao estresse - lutar, fugir, travar ou agradar?",
     "twitter_description": "Compare suas escolhas em oito situações cotidianas estressantes. É uma reflexão privada, não um diagnóstico ou avaliação validada."
   },
   "app": {
@@ -12,7 +12,7 @@
     "loading": "Carregando..."
   },
   "intro": {
-    "title": "Escolhas diante do estresse",
+    "title": "Teste de resposta ao estresse",
     "subtitle": "Enfrentar, sair, pausar ou se adaptar?",
     "feature_types": "4 rótulos de resposta",
     "feature_questions": "8 situações cotidianas",

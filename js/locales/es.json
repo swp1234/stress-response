@@ -1,10 +1,10 @@
 {
   "meta": {
-    "page_title": "Elecciones ante el estrés | DopaBrain",
+    "page_title": "Test de respuesta al estrés - ¿luchar, huir, bloquearse o complacer? | DopaBrain",
     "description": "Compara tus elecciones en ocho situaciones cotidianas estresantes. Es una reflexión privada, no un diagnóstico ni una evaluación validada.",
-    "og_title": "Elecciones ante el estrés",
+    "og_title": "Test de respuesta al estrés - ¿luchar, huir, bloquearse o complacer?",
     "og_description": "Compara tus elecciones en ocho situaciones cotidianas estresantes. Es una reflexión privada, no un diagnóstico ni una evaluación validada.",
-    "twitter_title": "Elecciones ante el estrés",
+    "twitter_title": "Test de respuesta al estrés - ¿luchar, huir, bloquearse o complacer?",
     "twitter_description": "Compara tus elecciones en ocho situaciones cotidianas estresantes. Es una reflexión privada, no un diagnóstico ni una evaluación validada."
   },
   "app": {
@@ -12,7 +12,7 @@
     "loading": "Cargando..."
   },
   "intro": {
-    "title": "Elecciones ante el estrés",
+    "title": "Test de respuesta al estrés",
     "subtitle": "¿Afrontar, alejarte, pausar o ceder?",
     "feature_types": "4 etiquetas de respuesta",
     "feature_questions": "8 situaciones cotidianas",

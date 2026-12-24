@@ -1,10 +1,10 @@
 {
   "meta": {
-    "page_title": "Stres anındaki seçimler | DopaBrain",
+    "page_title": "Stres Tepkisi Testi - Savaş, kaç, don ya da uyum sağla? | DopaBrain",
     "description": "Stresli sekiz günlük durumda yaptığınız seçimleri karşılaştırın. Bu özel bir düşünme etkinliğidir; tanı veya doğrulanmış değerlendirme değildir.",
-    "og_title": "Stres anındaki seçimler",
+    "og_title": "Stres Tepkisi Testi - Savaş, kaç, don ya da uyum sağla?",
     "og_description": "Stresli sekiz günlük durumda yaptığınız seçimleri karşılaştırın. Bu özel bir düşünme etkinliğidir; tanı veya doğrulanmış değerlendirme değildir.",
-    "twitter_title": "Stres anındaki seçimler",
+    "twitter_title": "Stres Tepkisi Testi - Savaş, kaç, don ya da uyum sağla?",
     "twitter_description": "Stresli sekiz günlük durumda yaptığınız seçimleri karşılaştırın. Bu özel bir düşünme etkinliğidir; tanı veya doğrulanmış değerlendirme değildir."
   },
   "app": {
@@ -12,7 +12,7 @@
     "loading": "Yükleniyor..."
   },
   "intro": {
-    "title": "Stres anındaki seçimler",
+    "title": "Stres Tepkisi Testi",
     "subtitle": "Yüzleşmek, uzaklaşmak, durmak veya uyum sağlamak?",
     "feature_types": "4 tepki etiketi",
     "feature_questions": "8 günlük durum",

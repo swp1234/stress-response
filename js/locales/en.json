@@ -1,10 +1,10 @@
 {
   "meta": {
-    "page_title": "Stress Response Choices | DopaBrain",
+    "page_title": "Stress Response Test - Fight, Flight, Freeze or Fawn? | DopaBrain",
     "description": "Compare the choices you make in eight stressful everyday scenarios. A private reflection activity, not a diagnosis or validated assessment.",
-    "og_title": "Stress Response Choices",
+    "og_title": "Stress Response Test - Fight, Flight, Freeze or Fawn?",
     "og_description": "Compare the choices you make in eight stressful everyday scenarios. A private reflection activity, not a diagnosis or validated assessment.",
-    "twitter_title": "Stress Response Choices",
+    "twitter_title": "Stress Response Test - Fight, Flight, Freeze or Fawn?",
     "twitter_description": "Compare the choices you make in eight stressful everyday scenarios. A private reflection activity, not a diagnosis or validated assessment."
   },
   "app": {
@@ -12,7 +12,7 @@
     "loading": "Loading..."
   },
   "intro": {
-    "title": "Stress Response Choices",
+    "title": "Stress Response Test",
     "subtitle": "Fight, flight, freeze, or accommodate?",
     "feature_types": "4 response labels",
     "feature_questions": "8 everyday scenarios",

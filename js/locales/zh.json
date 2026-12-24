@@ -1,10 +1,10 @@
 {
   "meta": {
-    "page_title": "压力情境选择回顾 | DopaBrain",
+    "page_title": "压力反应测试 - 战斗、逃跑、僵住还是讨好？ | DopaBrain",
     "description": "比较你在八个有压力的日常场景中所做的选择。这是私人反思活动，不是诊断或经过验证的评估。",
-    "og_title": "压力情境选择回顾",
+    "og_title": "压力反应测试 - 战斗、逃跑、僵住还是讨好？",
     "og_description": "比较你在八个有压力的日常场景中所做的选择。这是私人反思活动，不是诊断或经过验证的评估。",
-    "twitter_title": "压力情境选择回顾",
+    "twitter_title": "压力反应测试 - 战斗、逃跑、僵住还是讨好？",
     "twitter_description": "比较你在八个有压力的日常场景中所做的选择。这是私人反思活动，不是诊断或经过验证的评估。"
   },
   "app": {
@@ -12,7 +12,7 @@
     "loading": "加载中..."
   },
   "intro": {
-    "title": "压力情境选择回顾",
+    "title": "压力反应测试",
     "subtitle": "面对、离开、停顿，还是迁就？",
     "feature_types": "4种反应标签",
     "feature_questions": "8个日常场景",

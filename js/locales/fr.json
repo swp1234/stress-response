@@ -1,10 +1,10 @@
 {
   "meta": {
-    "page_title": "Choix face au stress | DopaBrain",
+    "page_title": "Test de réaction au stress - lutter, fuir, se figer ou céder ? | DopaBrain",
     "description": "Comparez vos choix dans huit situations quotidiennes stressantes. Une réflexion privée, pas un diagnostic ni une évaluation validée.",
-    "og_title": "Choix face au stress",
+    "og_title": "Test de réaction au stress - lutter, fuir, se figer ou céder ?",
     "og_description": "Comparez vos choix dans huit situations quotidiennes stressantes. Une réflexion privée, pas un diagnostic ni une évaluation validée.",
-    "twitter_title": "Choix face au stress",
+    "twitter_title": "Test de réaction au stress - lutter, fuir, se figer ou céder ?",
     "twitter_description": "Comparez vos choix dans huit situations quotidiennes stressantes. Une réflexion privée, pas un diagnostic ni une évaluation validée."
   },
   "app": {
@@ -12,7 +12,7 @@
     "loading": "Chargement..."
   },
   "intro": {
-    "title": "Choix face au stress",
+    "title": "Test de réaction au stress",
     "subtitle": "Affronter, partir, faire une pause ou s’adapter ?",
     "feature_types": "4 étiquettes de réponse",
     "feature_questions": "8 situations quotidiennes",
