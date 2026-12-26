@@ -440,8 +440,8 @@ class StressResponseApp {
         try {
             if (navigator.share) {
                 await navigator.share(shareData);
-            } else {
-                await navigator.clipboard.writeText(shareData.text + ' ' + shareData.url);
+            } else if (!await SaveShare.copy(shareData.text + ' ' + shareData.url)) {
+                return;
             }
             this.trackStage('stress_response_share');
             const button = document.getElementById('share-page');

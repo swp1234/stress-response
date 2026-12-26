@@ -23,7 +23,7 @@
     "start": "Bandingkan pilihanku",
     "retry": "Coba lagi",
     "next_action": "Ubah refleksi menjadi rencana 3 langkah",
-    "share": "Bagikan aktivitas ini"
+    "share": "Kirim tes ke teman"
   },
   "question": {
     "0": "Saat seseorang mengkritikmu secara tidak adil, kamu...",
@@ -89,7 +89,7 @@
     }
   },
   "share": {
-    "text": "Renungkan pilihanmu dalam delapan situasi sehari-hari.",
+    "text": "Saat stres, kamu melawan, menjauh, terdiam, atau menuruti orang lain? Cari tahu lewat delapan situasi.",
     "success": "Dibagikan"
   },
   "related": {

@@ -23,7 +23,7 @@
     "start": "Compare My Choices",
     "retry": "Try Again",
     "next_action": "Turn this reflection into a 3-step plan",
-    "share": "Share this activity"
+    "share": "Send the test to friends"
   },
   "question": {
     "0": "When someone criticizes you unfairly, you...",
@@ -89,7 +89,7 @@
     }
   },
   "share": {
-    "text": "Reflect on your choices across eight everyday scenarios.",
+    "text": "Under stress, do you fight, leave, freeze or please? Find out in eight everyday scenes.",
     "success": "Shared"
   },
   "related": {

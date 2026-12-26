@@ -23,7 +23,7 @@
     "start": "Meine Auswahl vergleichen",
     "retry": "Nochmal versuchen",
     "next_action": "Reflexion in einen 3-Schritte-Plan verwandeln",
-    "share": "Aktivität teilen"
+    "share": "Test an Freunde schicken"
   },
   "question": {
     "0": "Jemand kritisiert dich zu Unrecht. Was tust du?",
@@ -89,7 +89,7 @@
     }
   },
   "share": {
-    "text": "Reflektiere deine Auswahl in acht Alltagssituationen.",
+    "text": "Was machst du bei Stress: dagegenhalten, weggehen, erstarren oder nachgeben? Finde es in acht Situationen heraus.",
     "success": "Geteilt"
   },
   "related": {

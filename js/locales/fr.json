@@ -23,7 +23,7 @@
     "start": "Comparer mes choix",
     "retry": "Réessayer",
     "next_action": "Transformer cette réflexion en plan en 3 étapes",
-    "share": "Partager cette activité"
+    "share": "Envoyer le test à des amis"
   },
   "question": {
     "0": "Quelqu'un vous critique injustement. Que faites-vous ?",
@@ -89,7 +89,7 @@
     }
   },
   "share": {
-    "text": "Réfléchissez à vos choix dans huit situations quotidiennes.",
+    "text": "Face au stress, vous affrontez, vous partez, vous vous figez ou vous cédez ? Huit situations pour le savoir.",
     "success": "Partagé"
   },
   "related": {

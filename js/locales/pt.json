@@ -23,7 +23,7 @@
     "start": "Comparar minhas escolhas",
     "retry": "Tentar novamente",
     "next_action": "Transformar a reflexão em um plano de 3 passos",
-    "share": "Compartilhar esta atividade"
+    "share": "Enviar o teste a amigos"
   },
   "question": {
     "0": "Quando alguém te critica injustamente, você...",
@@ -89,7 +89,7 @@
     }
   },
   "share": {
-    "text": "Reflita sobre suas escolhas em oito situações cotidianas.",
+    "text": "No estresse, você enfrenta, se afasta, trava ou cede? Descubra em oito situações.",
     "success": "Compartilhado"
   },
   "related": {

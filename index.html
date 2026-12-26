@@ -106,11 +106,11 @@
     <meta name="theme-color" content="#6366f1">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css?v=20261227">
+    <link rel="stylesheet" href="css/style.css?v=20261227s">
 
     <!-- Preload critical scripts -->
-    <link rel="preload" href="js/i18n.js?v=20261227" as="script">
-    <link rel="preload" href="js/app.js?v=20261227" as="script">
+    <link rel="preload" href="js/i18n.js?v=20261227s" as="script">
+    <link rel="preload" href="js/app.js?v=20261227s" as="script">
   <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
 <style>.db-help{max-width:640px;margin:32px auto;padding:0 16px;text-align:left;line-height:1.7;font-size:15px;color:inherit}.db-help h2{font-size:18px;line-height:1.4;margin:0 0 8px;color:inherit}.db-help p{margin:0 0 12px;color:inherit}</style>
 </head>
@@ -204,6 +204,10 @@
                     <h1 id="result-title" class="result-title" tabindex="-1"></h1>
                 </div>
 
+                <div class="send-row one">
+                    <button id="share-page" class="share-btn send-main" data-i18n="button.share">Send the test to friends</button>
+                </div>
+
                 <div id="answer-reading" class="answer-reading" data-answer-reading></div>
 
                 <div class="result-description">
@@ -222,14 +226,6 @@
                     </div>
                 </div>
 
-                <!-- Share Section -->
-                <div class="share-section">
-                    <h3 data-i18n="result.share">Share this activity</h3>
-                    <div class="share-buttons">
-                        <button id="share-page" class="share-btn copy" data-i18n="button.share">Share this activity</button>
-                    </div>
-                </div>
-
                 <!-- Retry -->
                 <button id="retry-btn" class="btn btn-secondary" data-i18n="button.retry">Try Again</button>
             </div>
@@ -245,8 +241,9 @@
         </a>
     </footer>
 
-    <script src="js/i18n.js?v=20261227" defer></script>
-    <script src="js/app.js?v=20261227" defer></script>
+    <script src="/portal/js/save-share.js?v=3" defer></script>
+    <script src="js/i18n.js?v=20261227s" defer></script>
+    <script src="js/app.js?v=20261227s" defer></script>
     <script>
     if ('serviceWorker' in navigator) {
       navigator.serviceWorker.register('sw.js').catch(() => {});

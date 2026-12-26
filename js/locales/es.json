@@ -23,7 +23,7 @@
     "start": "Comparar mis elecciones",
     "retry": "Intentar de nuevo",
     "next_action": "Convertir esta reflexión en un plan de 3 pasos",
-    "share": "Compartir esta actividad"
+    "share": "Enviar el test a amigos"
   },
   "question": {
     "0": "Cuando alguien te critica injustamente, tú...",
@@ -89,7 +89,7 @@
     }
   },
   "share": {
-    "text": "Reflexiona sobre tus elecciones en ocho situaciones cotidianas.",
+    "text": "Con estrés, ¿te enfrentas, te alejas, te bloqueas o cedes? Descúbrelo en ocho situaciones.",
     "success": "Compartido"
   },
   "related": {

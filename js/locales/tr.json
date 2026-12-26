@@ -23,7 +23,7 @@
     "start": "Seçimlerimi karşılaştır",
     "retry": "Tekrar dene",
     "next_action": "Bu düşünceyi 3 adımlı plana dönüştür",
-    "share": "Bu etkinliği paylaş"
+    "share": "Testi arkadaşlarına gönder"
   },
   "question": {
     "0": "Biri seni haksız yere eleştirdiğinde ne yaparsın?",
@@ -89,7 +89,7 @@
     }
   },
   "share": {
-    "text": "Sekiz günlük durumda yaptığın seçimlere bir göz at.",
+    "text": "Stres altında karşı mı koyarsın, uzaklaşır mısın, donar mısın, uyum mu sağlarsın? Sekiz durumla öğren.",
     "success": "Paylaşıldı"
   },
   "related": {
