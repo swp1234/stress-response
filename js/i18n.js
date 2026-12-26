@@ -4,7 +4,7 @@ try {
     'use strict';
 
     var SUPPORTED = ['ko', 'en', 'ja', 'zh', 'es', 'pt', 'id', 'tr', 'de', 'fr', 'hi', 'ru'];
-    var LOCALE_VERSION = '20261227s';
+    var LOCALE_VERSION = '20261227w';
 
     function I18n() {
         this.translations = {};
